@@ -127,11 +127,14 @@
         const zip = new JSZip();
         const charter = song.charters?.[diff] || 'Unknown';
         const illustrator = song.illustrator || 'Unknown';
-        const lv = song.levels?.[diff];
-        const numLv = lv && !isNaN(Number(lv)) ? Number(lv) : null;
+
+        // songs.json にある定数データを使用
+        const rawLv = song.levels?.[diff] ?? '';
+        const parsedLv = parseFloat(rawLv);
+        const hasValidLv = !isNaN(parsedLv);
+
         // 表示用は整数切り捨て（例: "AT Lv.17"）
-        const intLv = numLv !== null ? Math.floor(numLv) : lv;
-        const levelText = intLv ? `${diff} Lv.${intLv}` : diff;
+        const levelText = hasValidLv ? `${diff} Lv.${Math.floor(parsedLv)}` : diff;
 
         const ymlLines = [
           `name: ${yamlStr(song.name)}`,
@@ -139,7 +142,7 @@
           `charter: ${yamlStr(charter)}`,
           `illustrator: ${yamlStr(illustrator)}`,
           `level: ${yamlStr(levelText)}`,
-          ...(numLv !== null ? `difficulty: ${numLv}` : ``),
+          ...(hasValidLv ? [`difficulty: ${parsedLv}`] : []),
           `chart: ${yamlStr(`${diff}.json`)}`,
           `music: ${yamlStr(`${assetId}.ogg`)}`,
           `illustration: ${yamlStr(`${assetId}.png`)}`,
