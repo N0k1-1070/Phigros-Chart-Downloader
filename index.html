@@ -740,14 +740,20 @@
 
       const musicUrl = `${REPO_RAW}/music/${encodeURIComponent(assetId)}.ogg`;
       const chartUrl = `${REPO_RAW}/chart/${encodeURIComponent(chartId)}/${diff}.json`;
-      const imageUrl = `${REPO_RAW}/illustration/${encodeURIComponent(assetId)}.png`;
+      const defaultImageUrl = `${REPO_RAW}/illustration/${encodeURIComponent(assetId)}.png`;
+      const diffImageUrl = `${REPO_RAW}/illustration/${encodeURIComponent(assetId)}_${diff}.png`;
 
       try {
-        const [musicRes, chartRes, imageRes] = await Promise.all([
+        let [musicRes, chartRes, imageRes] = await Promise.all([
           fetch(musicUrl),
           fetch(chartUrl),
-          fetch(imageUrl)
+          fetch(defaultImageUrl)
         ]);
+
+        // 通常ジャケットが存在しない場合は難易度別ジャケット(_EZ.png / _AT.png等)を取得
+        if (!imageRes.ok) {
+          imageRes = await fetch(diffImageUrl);
+        }
 
         if (!musicRes.ok || !chartRes.ok || !imageRes.ok) {
           throw new Error(`取得エラー (音楽:${musicRes.status}, 譜面:${chartRes.status}, 画像:${imageRes.status})`);
