@@ -595,7 +595,6 @@
   <div class="bgm-player">
     <button id="bgm-toggle" class="bgm-btn" type="button">▶ BGM OFF</button>
     <input id="bgm-volume" class="bgm-vol" type="range" min="0" max="1" step="0.05" value="0.4" title="BGM音量">
-    <audio id="bgm-audio" src="./bgm.ogg" loop preload="auto"></audio>
   </div>
 
   <script>
@@ -603,53 +602,98 @@
     const REPO_RAW = `https://${RAW_HOST}/7aGiven/Phigros_Resource`;
     let allSongs = [];
 
-    const bgmAudio = document.getElementById('bgm-audio');
     const bgmToggle = document.getElementById('bgm-toggle');
     const bgmVolume = document.getElementById('bgm-volume');
-    bgmAudio.volume = parseFloat(bgmVolume.value);
+
+    let audioCtx = null;
+    let gainNode = null;
+    let bgmBuffer = null;
+    let bgmSource = null;
+    let isBgmPlaying = false;
     let bgmManualOff = false;
+    let isLoadingBuffer = false;
 
     function updateBgmLabel() {
-      bgmToggle.textContent = bgmAudio.paused ? '▶ BGM OFF' : '❚❚ BGM ON';
+      bgmToggle.textContent = isBgmPlaying ? '❚❚ BGM ON' : '▶ BGM OFF';
     }
 
-    function tryPlayBgm() {
-      if (bgmManualOff || !bgmAudio.paused) return;
-      bgmAudio.play()
-        .then(() => {
-          updateBgmLabel();
-          removeAutoStartListeners();
-        })
-        .catch(() => {
-          updateBgmLabel();
-        });
+    async function startWebAudioBgm() {
+      if (bgmManualOff || isBgmPlaying || isLoadingBuffer) return;
+
+      try {
+        if (!audioCtx) {
+          const AudioCtx = window.AudioContext || window.webkitAudioContext;
+          audioCtx = new AudioCtx();
+          gainNode = audioCtx.createGain();
+          gainNode.gain.value = parseFloat(bgmVolume.value);
+          gainNode.connect(audioCtx.destination);
+        }
+
+        if (audioCtx.state === 'suspended') {
+          await audioCtx.resume();
+        }
+
+        if (!bgmBuffer) {
+          isLoadingBuffer = true;
+          const res = await fetch('./bgm.ogg');
+          const arrayBuf = await res.arrayBuffer();
+          bgmBuffer = await audioCtx.decodeAudioData(arrayBuf);
+          isLoadingBuffer = false;
+        }
+
+        if (bgmManualOff || isBgmPlaying) return;
+
+        bgmSource = audioCtx.createBufferSource();
+        bgmSource.buffer = bgmBuffer;
+        bgmSource.loop = true;
+        bgmSource.connect(gainNode);
+        bgmSource.start(0);
+
+        isBgmPlaying = true;
+        updateBgmLabel();
+        removeAutoStartListeners();
+      } catch (e) {
+        isLoadingBuffer = false;
+        updateBgmLabel();
+      }
+    }
+
+    function stopWebAudioBgm() {
+      if (bgmSource) {
+        try { bgmSource.stop(); } catch (e) {}
+        bgmSource.disconnect();
+        bgmSource = null;
+      }
+      isBgmPlaying = false;
+      updateBgmLabel();
     }
 
     function removeAutoStartListeners() {
-      document.removeEventListener('pointerdown', tryPlayBgm);
-      document.removeEventListener('keydown', tryPlayBgm);
+      document.removeEventListener('pointerdown', startWebAudioBgm);
+      document.removeEventListener('keydown', startWebAudioBgm);
     }
 
     bgmToggle.addEventListener('click', (e) => {
       e.stopPropagation();
-      if (bgmAudio.paused) {
+      removeAutoStartListeners();
+      if (!isBgmPlaying) {
         bgmManualOff = false;
-        bgmAudio.play().then(updateBgmLabel).catch(() => {});
+        startWebAudioBgm();
       } else {
         bgmManualOff = true;
-        bgmAudio.pause();
-        updateBgmLabel();
+        stopWebAudioBgm();
       }
-      removeAutoStartListeners();
     });
 
     bgmVolume.addEventListener('input', (e) => {
-      bgmAudio.volume = parseFloat(e.target.value);
+      if (gainNode) {
+        gainNode.gain.value = parseFloat(e.target.value);
+      }
     });
 
-    document.addEventListener('pointerdown', tryPlayBgm);
-    document.addEventListener('keydown', tryPlayBgm);
-    tryPlayBgm();
+    document.addEventListener('pointerdown', startWebAudioBgm);
+    document.addEventListener('keydown', startWebAudioBgm);
+    startWebAudioBgm();
 
     async function init() {
       try {
