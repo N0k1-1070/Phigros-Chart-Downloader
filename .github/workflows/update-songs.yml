@@ -18,6 +18,8 @@ jobs:
           node-version: '20'
       - name: 新規楽曲チェック実行
         run: node scripts/check-updates.js
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: 差分があれば自動コミット
         run: |
           git config user.name "github-actions[bot]"
