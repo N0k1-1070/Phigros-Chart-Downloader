@@ -128,24 +128,26 @@
         const charter = song.charters?.[diff] || 'Unknown';
         const illustrator = song.illustrator || 'Unknown';
         const lv = song.levels?.[diff];
-        // 小数点以下を切り捨てて整数に統一（例: "17.4" → "17"）
-        const intLv = lv && !isNaN(Number(lv)) ? Math.floor(Number(lv)) : lv;
+        const numLv = lv && !isNaN(Number(lv)) ? Number(lv) : null;
+        // 表示用は整数切り捨て（例: "AT Lv.17"）
+        const intLv = numLv !== null ? Math.floor(numLv) : lv;
         const levelText = intLv ? `${diff} Lv.${intLv}` : diff;
 
-        const infoYml = [
+        const ymlLines = [
           `name: ${yamlStr(song.name)}`,
           `composer: ${yamlStr(song.composer)}`,
           `charter: ${yamlStr(charter)}`,
           `illustrator: ${yamlStr(illustrator)}`,
           `level: ${yamlStr(levelText)}`,
+          ...(numLv !== null ? [`difficulty: ${numLv}`] : []),
           `chart: ${yamlStr(`${diff}.json`)}`,
           `music: ${yamlStr(`${assetId}.ogg`)}`,
           `illustration: ${yamlStr(`${assetId}.png`)}`,
           `aspectRatio: 1.777777`,
           `backgroundDim: 0.6`
-        ].join("\n");
+        ];
 
-        zip.file("info.yml", infoYml);
+        zip.file("info.yml", ymlLines.join("\n"));
         zip.file(`${assetId}.ogg`, await musicRes.blob());
         zip.file(`${diff}.json`, await chartRes.blob());
         zip.file(`${assetId}.png`, await imageRes.blob());
