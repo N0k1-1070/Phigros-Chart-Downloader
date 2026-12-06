@@ -10,6 +10,12 @@ async function main() {
   const apiHost = 'api.github' + '.com';
   const rawHost = 'raw.githubusercontent' + '.com';
 
+  // GitHub API用の認証ヘッダー（レート制限回避）
+  const apiHeaders = { 'User-Agent': 'Phigros-Resource-Downloader' };
+  if (process.env.GITHUB_TOKEN) {
+    apiHeaders['Authorization'] = `Bearer ${process.env.GITHUB_TOKEN}`;
+  }
+
   // 1. infoブランチから info.tsv を取得
   const infoUrl = `https://${rawHost}/${OWNER}/${REPO}/${INFO_BRANCH}/info.tsv`;
   const infoRes = await fetch(infoUrl, {
@@ -75,9 +81,7 @@ async function main() {
 
   // 3. chartブランチから全フォルダ・難易度一覧を取得
   const treeUrl = `https://${apiHost}/repos/${OWNER}/${REPO}/git/trees/${CHART_BRANCH}?recursive=1`;
-  const treeRes = await fetch(treeUrl, {
-    headers: { 'User-Agent': 'Phigros-Resource-Downloader' }
-  });
+  const treeRes = await fetch(treeUrl, { headers: apiHeaders });
   const data = await treeRes.json();
 
   if (!data.tree) {
