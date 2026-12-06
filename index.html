@@ -291,6 +291,45 @@
       box-shadow: 0 0 12px var(--accent-glow);
     }
 
+    .search-wrap {
+      position: relative;
+      width: 100%;
+    }
+
+    .search-wrap input[type="text"] {
+      padding-right: 36px;
+    }
+
+    .clear-btn {
+      position: absolute;
+      right: 10px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(56, 189, 248, 0.15);
+      border: 1px solid rgba(56, 189, 248, 0.35);
+      color: #7dd3fc;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      font-size: 0.78rem;
+      line-height: 1;
+      cursor: pointer;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 0;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    .clear-btn:hover {
+      background: rgba(56, 189, 248, 0.35);
+      color: #fff;
+    }
+
+    .clear-btn.visible {
+      display: flex;
+    }
+
     #status {
       font-size: 0.82rem;
       color: #7dd3fc;
@@ -504,7 +543,10 @@
       </div>
     </div>
     
-    <input type="text" id="search-input" placeholder="曲名・作曲者・絵師・譜師・定数で検索...">
+    <div class="search-wrap">
+      <input type="text" id="search-input" placeholder="曲名・作曲者・絵師・譜師・定数で検索...">
+      <button type="button" id="search-clear" class="clear-btn" title="検索をクリア">✕</button>
+    </div>
   </div>
 
   <div id="status">楽曲リストを読み込み中...</div>
@@ -836,6 +878,21 @@
     }
 
     document.getElementById('search-input').addEventListener('input', debouncedUpdate);
+    const searchInput = document.getElementById('search-input');
+    const searchClear = document.getElementById('search-clear');
+
+    searchInput.addEventListener('input', () => {
+      searchClear.classList.toggle('visible', searchInput.value.length > 0);
+    });
+
+    searchClear.addEventListener('click', () => {
+      searchInput.value = '';
+      searchClear.classList.remove('visible');
+      clearTimeout(searchTimer);
+      updateView();
+      searchInput.focus();
+    });
+
     document.getElementById('filter-at').addEventListener('change', updateView);
     document.getElementById('min-const').addEventListener('input', debouncedUpdate);
     document.getElementById('max-const').addEventListener('input', debouncedUpdate);
