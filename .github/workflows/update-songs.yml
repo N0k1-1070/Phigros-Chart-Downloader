@@ -2,9 +2,8 @@ name: Daily Song List Update
 
 on:
   schedule:
-    # 毎日 UTC 19:00（＝日本時間 翌朝 04:00）に自動実行
     - cron: '0 19 * * *'
-  workflow_dispatch: # GitHub画面からいつでも手動実行できるボタンを追加
+  workflow_dispatch:
 
 permissions:
   contents: write
@@ -22,7 +21,6 @@ jobs:
       - name: 差分があれば自動コミット
         run: |
           git config user.name "github-actions[bot]"
-          git config user.email "github-actions[bot]@https://github.com"
+          git config user.email "41898282+github-actions[bot]@https://github.com"
           git add songs.json
           git diff --quiet && git diff --staged --quiet || (git commit -m "chore: 楽曲リスト自動更新" && git push)
-
