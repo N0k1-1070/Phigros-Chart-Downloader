@@ -607,18 +607,20 @@
 
     let audioCtx = null;
     let gainNode = null;
+    let bgmRawPromise = fetch('./bgm.ogg').then(r => r.arrayBuffer()).catch(() => null);
     let bgmBuffer = null;
     let bgmSource = null;
     let isBgmPlaying = false;
     let bgmManualOff = false;
-    let isLoadingBuffer = false;
+    let isStarting = false;
 
     function updateBgmLabel() {
       bgmToggle.textContent = isBgmPlaying ? '❚❚ BGM ON' : '▶ BGM OFF';
     }
 
     async function startWebAudioBgm() {
-      if (bgmManualOff || isBgmPlaying || isLoadingBuffer) return;
+      if (bgmManualOff || isBgmPlaying || isStarting) return;
+      isStarting = true;
 
       try {
         if (!audioCtx) {
@@ -633,15 +635,23 @@
           await audioCtx.resume();
         }
 
-        if (!bgmBuffer) {
-          isLoadingBuffer = true;
-          const res = await fetch('./bgm.ogg');
-          const arrayBuf = await res.arrayBuffer();
-          bgmBuffer = await audioCtx.decodeAudioData(arrayBuf);
-          isLoadingBuffer = false;
+        // まだロック解除されていない場合は中断し、次の操作で再試行
+        if (audioCtx.state !== 'running') {
+          isStarting = false;
+          return;
         }
 
-        if (bgmManualOff || isBgmPlaying) return;
+        if (!bgmBuffer) {
+          const raw = await bgmRawPromise;
+          if (!raw) throw new Error('BGM load failed');
+          // slice(0)でコピーを渡すことで再デコード時のエラーを防止
+          bgmBuffer = await audioCtx.decodeAudioData(raw.slice(0));
+        }
+
+        if (bgmManualOff || isBgmPlaying) {
+          isStarting = false;
+          return;
+        }
 
         bgmSource = audioCtx.createBufferSource();
         bgmSource.buffer = bgmBuffer;
@@ -653,8 +663,9 @@
         updateBgmLabel();
         removeAutoStartListeners();
       } catch (e) {
-        isLoadingBuffer = false;
         updateBgmLabel();
+      } finally {
+        isStarting = false;
       }
     }
 
@@ -669,7 +680,8 @@
     }
 
     function removeAutoStartListeners() {
-      document.removeEventListener('pointerdown', startWebAudioBgm);
+      document.removeEventListener('click', startWebAudioBgm);
+      document.removeEventListener('touchend', startWebAudioBgm);
       document.removeEventListener('keydown', startWebAudioBgm);
     }
 
@@ -691,7 +703,8 @@
       }
     });
 
-    document.addEventListener('pointerdown', startWebAudioBgm);
+    document.addEventListener('click', startWebAudioBgm);
+    document.addEventListener('touchend', startWebAudioBgm);
     document.addEventListener('keydown', startWebAudioBgm);
     startWebAudioBgm();
 
