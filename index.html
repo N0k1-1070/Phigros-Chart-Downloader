@@ -73,37 +73,45 @@
       pointer-events: none;
     }
     
-    /* 下から上へ波のように発光するパルスエフェクト */
+    /* 下から上へ波のように発光するパルスエフェクト */    /* 下から上へ波のように発光するパルスエフェクト（GPU軽量版） */
     .cyber-wave {
       position: fixed;
       inset: 0;
       z-index: -1;
       pointer-events: none;
+      overflow: hidden;
+    }
+
+    .cyber-wave::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 0;
+      height: 220vh;
       background-image:
         linear-gradient(rgba(56, 189, 248, 0.32) 1px, transparent 1px),
         linear-gradient(90deg, rgba(56, 189, 248, 0.32) 1px, transparent 1px);
       background-size: 120px 120px;
       mask-image: linear-gradient(
-        to top,
-        transparent 0%,
-        rgba(0, 0, 0, 0.9) 12%,
-        transparent 28%
+        to bottom,
+        transparent 35%,
+        rgba(0, 0, 0, 0.95) 50%,
+        transparent 65%
       );
       -webkit-mask-image: linear-gradient(
-        to top,
-        transparent 0%,
-        rgba(0, 0, 0, 0.9) 12%,
-        transparent 28%
+        to bottom,
+        transparent 35%,
+        rgba(0, 0, 0, 0.95) 50%,
+        transparent 65%
       );
-      mask-size: 100% 250%;
-      -webkit-mask-size: 100% 250%;
+      will-change: transform, opacity;
       animation: gridWaveUp 7s ease-in-out infinite;
     }
 
     @keyframes gridWaveUp {
       0% {
-        mask-position: 0% 100%;
-        -webkit-mask-position: 0% 100%;
+        transform: translate3d(0, 15%, 0);
         opacity: 0;
       }
       15% {
@@ -113,8 +121,7 @@
         opacity: 0.85;
       }
       100% {
-        mask-position: 0% 0%;
-        -webkit-mask-position: 0% 0%;
+        transform: translate3d(0, -65%, 0);
         opacity: 0;
       }
     }
@@ -245,27 +252,23 @@
 
     .song-card {
       position: relative;
-      background: linear-gradient(135deg, rgba(16, 24, 42, 0.86) 0%, rgba(10, 15, 28, 0.92) 100%);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      border: 1px solid rgba(56, 189, 248, 0.18);
-      border-left: 3px solid rgba(56, 189, 248, 0.55);
-      border-radius: 8px;
-      clip-path: polygon(0 0, 100% 0, 100% calc(100% - 12px), calc(100% - 12px) 100%, 0 100%);
+      background: linear-gradient(135deg, rgba(16, 24, 42, 0.94) 0%, rgba(10, 15, 28, 0.97) 100%);
+      border: 1px solid rgba(56, 189, 248, 0.2);
+      border-left: 3px solid rgba(56, 189, 248, 0.6);
+      border-radius: 6px;
       margin-bottom: 12px;
       overflow: hidden;
       display: flex;
       align-items: center;
       gap: 14px;
       padding: 10px;
-      transition: transform 0.15s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+      transition: transform 0.15s ease, border-color 0.2s ease;
     }
 
     .song-card:hover {
       transform: translateY(-2px);
       border-color: rgba(56, 189, 248, 0.65);
       border-left-color: #38bdf8;
-      box-shadow: 0 6px 24px rgba(2, 132, 199, 0.25);
     }
 
     .jacket-wrap {
