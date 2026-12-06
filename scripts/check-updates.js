@@ -15,7 +15,7 @@ async function main() {
   const songMap = new Map(songs.map(s => [s.id, s]));
 
   // GitHub Trees API で chart ブランチの全ファイル一覧を取得
-  const treeUrl = `https://github.com{OWNER}/${REPO}/git/trees/${CHART_BRANCH}?recursive=1`;
+  const treeUrl = `https://github.com`;
   const res = await fetch(treeUrl, {
     headers: { 'User-Agent': 'Phigros-Resource-Downloader' }
   });
