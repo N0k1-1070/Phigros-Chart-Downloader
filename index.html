@@ -607,7 +607,9 @@
 
     let audioCtx = null;
     let gainNode = null;
-    let bgmRawPromise = fetch('./bgm.ogg').then(r => r.arrayBuffer()).catch(() => null);
+    let bgmRawPromise = fetch('./bgm.mp3')
+      .then(r => (r.ok ? r.arrayBuffer() : fetch('./bgm.ogg').then(r2 => r2.arrayBuffer())))
+      .catch(() => null);
     let bgmBuffer = null;
     let bgmSource = null;
     let isBgmPlaying = false;
@@ -635,23 +637,13 @@
           await audioCtx.resume();
         }
 
-        // まだロック解除されていない場合は中断し、次の操作で再試行
-        if (audioCtx.state !== 'running') {
-          isStarting = false;
-          return;
-        }
-
         if (!bgmBuffer) {
           const raw = await bgmRawPromise;
           if (!raw) throw new Error('BGM load failed');
-          // slice(0)でコピーを渡すことで再デコード時のエラーを防止
           bgmBuffer = await audioCtx.decodeAudioData(raw.slice(0));
         }
 
-        if (bgmManualOff || isBgmPlaying) {
-          isStarting = false;
-          return;
-        }
+        if (bgmManualOff || isBgmPlaying) return;
 
         bgmSource = audioCtx.createBufferSource();
         bgmSource.buffer = bgmBuffer;
@@ -680,7 +672,7 @@
     }
 
     function removeAutoStartListeners() {
-      document.removeEventListener('click', startWebAudioBgm);
+      document.removeEventListener('pointerup', startWebAudioBgm);
       document.removeEventListener('touchend', startWebAudioBgm);
       document.removeEventListener('keydown', startWebAudioBgm);
     }
@@ -703,10 +695,9 @@
       }
     });
 
-    document.addEventListener('click', startWebAudioBgm);
+    document.addEventListener('pointerup', startWebAudioBgm);
     document.addEventListener('touchend', startWebAudioBgm);
     document.addEventListener('keydown', startWebAudioBgm);
-    startWebAudioBgm();
 
     async function init() {
       try {
