@@ -1,1 +1,159 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Phigros リソースダウンローダー</title>
+  <script src="https://cloudflare.com"></script>
+  <style>
+    body { font-family: sans-serif; max-width: 800px; margin: 20px auto; padding: 0 15px; background: #121212; color: #eee; }
+    .controls { background: #1e1e1e; padding: 15px; border-radius: 8px; margin-bottom: 20px; position: sticky; top: 10px; z-index: 10; }
+    input[type="text"] { width: 100%; padding: 8px; margin-top: 10px; box-sizing: border-box; border-radius: 4px; border: 1px solid #444; background: #2a2a2a; color: #fff; }
+    .song-card { background: #1e1e1e; padding: 12px 15px; margin-bottom: 10px; border-radius: 6px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
+    .song-info { flex: 1; min-width: 200px; }
+    .song-title { font-weight: bold; font-size: 1.05em; }
+    .song-composer { font-size: 0.85em; color: #aaa; }
+    .diff-buttons { display: flex; gap: 6px; }
+    button { padding: 6px 12px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; color: #fff; }
+    button:disabled { opacity: 0.5; cursor: wait; }
+    .btn-EZ { background: #4caf50; }
+    .btn-HD { background: #2196f3; }
+    .btn-IN { background: #f44336; }
+    .btn-AT { background: #616161; }
+  </style>
+</head>
+<body>
+  <h1>Phigros リソースダウンローダー</h1>
+
+  <div class="controls">
+    <div>
+      <strong>ダウンロード形式：</strong>
+      <label><input type="radio" name="format" value="zip" checked> .zip（デフォルト）</label>
+      <label style="margin-left: 12px;"><input type="radio" name="format" value="pez"> .pez（Phira用）</label>
+    </div>
+    <input type="text" id="search-input" placeholder="曲名・作曲者で検索...">
+  </div>
+
+  <div id="status">楽曲リストを読み込み中...</div>
+  <div id="song-list"></div>
+
+  <script>
+    const REPO_RAW = "https://githubusercontent.com";
+    let allSongs = [];
+
+    async function init() {
+      try {
+        const res = await fetch('./songs.json?t=' + Date.now());
+        allSongs = await res.json();
+        document.getElementById('status').textContent = `全 ${allSongs.length} 曲`;
+        renderSongs(allSongs);
+      } catch (e) {
+        document.getElementById('status').textContent = "songs.json の読み込みに失敗しました。GitHub Actionsを実行してください。";
+      }
+    }
+
+    function renderSongs(songs) {
+      const container = document.getElementById('song-list');
+      container.innerHTML = '';
+
+      songs.forEach(song => {
+        const card = document.createElement('div');
+        card.className = 'song-card';
+
+        const info = document.createElement('div');
+        info.className = 'song-info';
+        info.innerHTML = `
+          <div class="song-title">${escapeHtml(song.name)}</div>
+          <div class="song-composer">${escapeHtml(song.composer)}</div>
+        `;
+
+        const btnGroup = document.createElement('div');
+        btnGroup.className = 'diff-buttons';
+
+        song.difficulties.forEach(diff => {
+          const btn = document.createElement('button');
+          btn.className = `btn-${diff}`;
+          btn.textContent = diff;
+          btn.onclick = () => downloadPackage(song, diff, btn);
+          btnGroup.appendChild(btn);
+        });
+
+        card.appendChild(info);
+        card.appendChild(btnGroup);
+        container.appendChild(card);
+      });
+    }
+
+    async function downloadPackage(song, diff, btnElement) {
+      const format = document.querySelector('input[name="format"]:checked').value;
+      const originalText = btnElement.textContent;
+      btnElement.disabled = true;
+      btnElement.textContent = "...";
+
+      const encodedId = encodeURIComponent(song.id);
+      const musicUrl = `${REPO_RAW}/music/${encodedId}.ogg`;
+      const chartUrl = `${REPO_RAW}/chart/${encodedId}/${diff}.json`;
+      const imageUrl = `${REPO_RAW}/illustration/${encodedId}.png`;
+
+      try {
+        const [musicRes, chartRes, imageRes] = await Promise.all([
+          fetch(musicUrl),
+          fetch(chartUrl),
+          fetch(imageUrl)
+        ]);
+
+        if (!musicRes.ok || !chartRes.ok || !imageRes.ok) {
+          throw new Error(`取得エラー (音楽:${musicRes.status}, 譜面:${chartRes.status}, 画像:${imageRes.status})`);
+        }
+
+        const zip = new JSZip();
+
+        // Phira互換 info.txt
+        const infoTxt = [
+          "#",
+          `Name: ${song.name}`,
+          `Path: ${song.id}`,
+          `Song: ${song.id}.ogg`,
+          `Picture: ${song.id}.png`,
+          `Chart: ${diff}.json`,
+          `Level: ${diff}`,
+          `Composer: ${song.composer}`,
+          `Charter: Unknown`
+        ].join("\n");
+
+        zip.file("info.txt", infoTxt);
+        zip.file(`${song.id}.ogg`, await musicRes.blob());
+        zip.file(`${diff}.json`, await chartRes.blob());
+        zip.file(`${song.id}.png`, await imageRes.blob());
+
+        const blob = await zip.generateAsync({ type: "blob" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = `${song.name}_${diff}.${format}`;
+        a.click();
+        URL.revokeObjectURL(a.href);
+      } catch (err) {
+        alert(`ダウンロード失敗: ${err.message}`);
+      } finally {
+        btnElement.disabled = false;
+        btnElement.textContent = originalText;
+      }
+    }
+
+    function escapeHtml(str) {
+      return str.replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
+    }
+
+    document.getElementById('search-input').addEventListener('input', (e) => {
+      const q = e.target.value.toLowerCase();
+      const filtered = allSongs.filter(s =>
+        s.name.toLowerCase().includes(q) || s.composer.toLowerCase().includes(q)
+      );
+      renderSongs(filtered);
+    });
+
+    init();
+  </script>
+</body>
+</html>
 
