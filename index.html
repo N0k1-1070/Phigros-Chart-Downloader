@@ -2,8 +2,14 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Phigros リソースダウンローダー</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Phigros DL">
+  <meta name="theme-color" content="#050811">
+  <link rel="manifest" href="./manifest.json">
+  <title>Phigros Resource Downloader</title>
   <script>
     const s = document.createElement('script');
     s.src = 'https://cdnjs.cloudflare' + '.com/ajax/libs/jszip/3.10.1/jszip.min.js';
@@ -35,7 +41,7 @@
       font-weight: 300;
       max-width: 900px;
       margin: 0 auto;
-      padding: 24px 16px 88px;
+      padding: calc(24px + env(safe-area-inset-top)) 16px calc(88px + env(safe-area-inset-bottom));
       background-color: var(--bg-main);
       color: var(--text-main);
       min-height: 100vh;
@@ -600,32 +606,49 @@
     const bgmToggle = document.getElementById('bgm-toggle');
     const bgmVolume = document.getElementById('bgm-volume');
     bgmAudio.volume = parseFloat(bgmVolume.value);
+    let bgmManualOff = false;
 
     function updateBgmLabel() {
       bgmToggle.textContent = bgmAudio.paused ? '▶ BGM OFF' : '❚❚ BGM ON';
     }
 
+    function tryPlayBgm() {
+      if (bgmManualOff || !bgmAudio.paused) return;
+      bgmAudio.play()
+        .then(() => {
+          updateBgmLabel();
+          removeAutoStartListeners();
+        })
+        .catch(() => {
+          updateBgmLabel();
+        });
+    }
+
+    function removeAutoStartListeners() {
+      document.removeEventListener('pointerdown', tryPlayBgm);
+      document.removeEventListener('keydown', tryPlayBgm);
+    }
+
     bgmToggle.addEventListener('click', (e) => {
       e.stopPropagation();
       if (bgmAudio.paused) {
+        bgmManualOff = false;
         bgmAudio.play().then(updateBgmLabel).catch(() => {});
       } else {
+        bgmManualOff = true;
         bgmAudio.pause();
         updateBgmLabel();
       }
+      removeAutoStartListeners();
     });
 
     bgmVolume.addEventListener('input', (e) => {
       bgmAudio.volume = parseFloat(e.target.value);
     });
 
-    function autoStartBgmOnce() {
-      if (bgmAudio.paused) {
-        bgmAudio.play().then(updateBgmLabel).catch(() => {});
-      }
-      document.removeEventListener('pointerdown', autoStartBgmOnce);
-    }
-    document.addEventListener('pointerdown', autoStartBgmOnce);
+    document.addEventListener('pointerdown', tryPlayBgm);
+    document.addEventListener('keydown', tryPlayBgm);
+    tryPlayBgm();
 
     async function init() {
       try {
