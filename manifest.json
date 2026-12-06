@@ -1,0 +1,8 @@
+{
+  "name": "Phigros Resource Downloader",
+  "short_name": "Phigros DL",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#050811",
+  "theme_color": "#050811"
+}
