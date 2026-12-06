@@ -9,33 +9,298 @@
     s.src = 'https://cdnjs.cloudflare' + '.com/ajax/libs/jszip/3.10.1/jszip.min.js';
     document.head.appendChild(s);
   </script>
+    <script>
+    const gf = document.createElement('link');
+    gf.rel = 'stylesheet';
+    gf.href = 'https://fonts.googleapis' + '.com/css2?family=Orbitron:wght@400;600;700&family=M+PLUS+1:wght@300;400;700&display=swap';
+    document.head.appendChild(gf);
+  </script>
   <style>
-    body { font-family: sans-serif; max-width: 800px; margin: 20px auto; padding: 0 15px; background: #121212; color: #eee; }
-    .controls { background: #1e1e1e; padding: 15px; border-radius: 8px; margin-bottom: 20px; position: sticky; top: 10px; z-index: 10; }
-    input[type="text"] { width: 100%; padding: 8px; margin-top: 10px; box-sizing: border-box; border-radius: 4px; border: 1px solid #444; background: #2a2a2a; color: #fff; }
-    .song-card { background: #1e1e1e; padding: 12px 15px; margin-bottom: 10px; border-radius: 6px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
-    .song-info { flex: 1; min-width: 200px; }
-    .song-title { font-weight: bold; font-size: 1.05em; }
-    .song-composer { font-size: 0.85em; color: #aaa; margin-top: 2px; }
-    .diff-buttons { display: flex; gap: 6px; flex-wrap: wrap; }
-    button { padding: 6px 10px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; color: #fff; font-size: 0.85em; }
-    button:disabled { opacity: 0.5; cursor: wait; }
-    .btn-EZ { background: #4caf50; }
-    .btn-HD { background: #2196f3; }
-    .btn-IN { background: #f44336; }
-    .btn-AT { background: #616161; }
+    :root {
+      --bg-main: #0b0e14;
+      --bg-panel: rgba(24, 29, 40, 0.88);
+      --border-color: rgba(255, 255, 255, 0.1);
+      --text-main: #f1f5f9;
+      --text-sub: #94a3b8;
+      --accent: #38bdf8;
+    }
+
+    * {
+      box-sizing: border-box;
+      font-family: inherit;
+    }
+
+    body {
+      font-family: "Orbitron", "M PLUS 1", sans-serif;
+      font-weight: 300;
+      max-width: 900px;
+      margin: 0 auto;
+      padding: 20px 16px 60px;
+      background: radial-gradient(circle at top, #172033 0%, var(--bg-main) 60%);
+      color: var(--text-main);
+      min-height: 100vh;
+    }
+
+    header {
+      text-align: center;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: 1.5rem;
+      letter-spacing: 0.04em;
+      background: linear-gradient(90deg, #fff, #7dd3fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .subtitle {
+      font-size: 0.82rem;
+      color: var(--text-sub);
+      margin-top: 4px;
+    }
+
+    .controls {
+      background: var(--bg-panel);
+      backdrop-filter: blur(12px);
+      -webkit-backdrop-filter: blur(12px);
+      border: 1px solid var(--border-color);
+      padding: 14px 16px;
+      border-radius: 12px;
+      margin-bottom: 16px;
+      position: sticky;
+      top: 10px;
+      z-index: 20;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+
+    .control-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 10px;
+    }
+
+    .format-switch {
+      display: inline-flex;
+      background: #0f131a;
+      padding: 3px;
+      border-radius: 8px;
+      border: 1px solid var(--border-color);
+    }
+
+    .format-switch label {
+      cursor: pointer;
+      padding: 6px 14px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: bold;
+      color: var(--text-sub);
+      transition: all 0.2s;
+      user-select: none;
+    }
+
+    .format-switch input {
+      display: none;
+    }
+
+    .format-switch label:has(input:checked) {
+      background: #2563eb;
+      color: #fff;
+      box-shadow: 0 2px 8px rgba(37, 99, 235, 0.4);
+    }
+
+    .filter-group {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+    }
+
+    select {
+      background: #131822;
+      color: var(--text-main);
+      border: 1px solid var(--border-color);
+      padding: 6px 10px;
+      border-radius: 8px;
+      font-size: 0.85rem;
+      outline: none;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      padding: 10px 14px;
+      border-radius: 8px;
+      border: 1px solid var(--border-color);
+      background: #0f131a;
+      color: #fff;
+      font-size: 0.95rem;
+      outline: none;
+      transition: border-color 0.2s;
+    }
+
+    input[type="text"]:focus {
+      border-color: var(--accent);
+    }
+
+    #status {
+      font-size: 0.85rem;
+      color: var(--text-sub);
+      margin: 0 4px 12px;
+    }
+
+    .song-card {
+      position: relative;
+      background: #151a24;
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      margin-bottom: 12px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      padding: 10px;
+      transition: transform 0.15s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+    }
+
+    .song-card:hover {
+      transform: translateY(-2px);
+      border-color: rgba(56, 189, 248, 0.45);
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.4);
+    }
+
+    .jacket-wrap {
+      width: 128px;
+      height: 72px;
+      flex-shrink: 0;
+      border-radius: 8px;
+      overflow: hidden;
+      background: #0d1117;
+      border: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .jacket-wrap img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform 0.3s ease;
+    }
+
+    .song-card:hover .jacket-wrap img {
+      transform: scale(1.05);
+    }
+
+    .song-body {
+      flex: 1;
+      min-width: 0;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .song-info {
+      flex: 1;
+      min-width: 180px;
+    }
+
+    .song-title {
+      font-weight: 700;
+      font-size: 1.02rem;
+      color: #fff;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .song-composer {
+      font-size: 0.82rem;
+      color: var(--text-sub);
+      margin-top: 3px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .song-meta {
+      font-size: 0.74rem;
+      color: #64748b;
+      margin-top: 3px;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+
+    .diff-buttons {
+      display: flex;
+      gap: 6px;
+      flex-wrap: wrap;
+    }
+
+    button {
+      padding: 7px 11px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-weight: 700;
+      color: #fff;
+      font-size: 0.82rem;
+      letter-spacing: 0.02em;
+      transition: filter 0.15s, transform 0.1s;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    }
+
+    button:hover:not(:disabled) { filter: brightness(1.12); }
+    button:active:not(:disabled) { transform: scale(0.96); }
+    button:disabled { opacity: 0.55; cursor: wait; }
+
+    .btn-EZ { background: linear-gradient(135deg, #22c55e, #15803d); }
+    .btn-HD { background: linear-gradient(135deg, #3b82f6, #1d4ed8); }
+    .btn-IN { background: linear-gradient(135deg, #ef4444, #b91c1c); }
+    .btn-AT { background: linear-gradient(135deg, #52525b, #27272a); border: 1px solid rgba(255,255,255,0.2); }
+
+    @media (max-width: 600px) {
+      .song-card { flex-direction: column; align-items: stretch; gap: 10px; }
+      .jacket-wrap { width: 100%; height: 120px; }
+      .diff-buttons { width: 100%; }
+      .diff-buttons button { flex: 1; padding: 9px 6px; }
+    }
   </style>
 </head>
 <body>
-  <h1>Phigros リソースダウンローダー</h1>
+  <header>
+    <h1>Phigros Resource Downloader</h1>
+    <div class="subtitle">音楽・譜面・ジャケットを一括パッケージ化（ZIP / PEZ）</div>
+  </header>
 
   <div class="controls">
-    <div>
-      <strong>ダウンロード形式：</strong>
-      <label><input type="radio" name="format" value="zip" checked> .zip（デフォルト）</label>
-      <label style="margin-left: 12px;"><input type="radio" name="format" value="pez"> .pez（Phira用）</label>
+    <div class="control-top">
+      <div class="format-switch">
+        <label><input type="radio" name="format" value="zip" checked><span>.ZIP（汎用）</span></label>
+        <label><input type="radio" name="format" value="pez"><span>.PEZ（Phira用）</span></label>
+      </div>
+
+      <div class="filter-group">
+        <select id="filter-select">
+          <option value="all">すべて表示</option>
+          <option value="AT">AT譜面ありのみ</option>
+          <option value="16plus">最高定数 16.0以上</option>
+          <option value="15plus">最高定数 15.0以上</option>
+        </select>
+
+        <select id="sort-select">
+          <option value="name">曲名順 (A→Z)</option>
+          <option value="level-desc">最高定数が高い順</option>
+          <option value="level-asc">最高定数が低い順</option>
+        </select>
+      </div>
     </div>
-    <input type="text" id="search-input" placeholder="曲名・作曲者・譜師・定数で検索...">
+
+    <input type="text" id="search-input" placeholder="曲名・作曲者・絵師・譜師・定数で検索...">
   </div>
 
   <div id="status">楽曲リストを読み込み中...</div>
@@ -50,11 +315,53 @@
       try {
         const res = await fetch('./songs.json?t=' + Date.now());
         allSongs = await res.json();
-        document.getElementById('status').textContent = `全 ${allSongs.length} 曲`;
-        renderSongs(allSongs);
+        updateView();
       } catch (e) {
-        document.getElementById('status').textContent = "songs.json の読み込みに失敗しました。GitHub Actionsを実行してください。";
+        document.getElementById('status').textContent = "songs.json の読み込みに失敗しました。";
       }
+    }
+
+    function getMaxConstant(song) {
+      if (!song.levels) return 0;
+      const nums = Object.values(song.levels)
+        .map(v => parseFloat(v))
+        .filter(n => !isNaN(n));
+      return nums.length > 0 ? Math.max(...nums) : 0;
+    }
+    function updateView() {
+      const q = document.getElementById('search-input').value.toLowerCase();
+      const filterType = document.getElementById('filter-select').value;
+      const sortType = document.getElementById('sort-select').value;
+
+      let filtered = allSongs.filter(s => {
+        const chartersStr = Object.values(s.charters || {}).join(' ').toLowerCase();
+        const levelsStr = Object.values(s.levels || {}).join(' ').toLowerCase();
+        const matchText =
+          s.name.toLowerCase().includes(q) ||
+          s.composer.toLowerCase().includes(q) ||
+          (s.illustrator || '').toLowerCase().includes(q) ||
+          chartersStr.includes(q) ||
+          levelsStr.includes(q);
+
+        if (!matchText) return false;
+        if (filterType === 'AT') return s.difficulties.includes('AT');
+        if (filterType === '16plus') return getMaxConstant(s) >= 16.0;
+        if (filterType === '15plus') return getMaxConstant(s) >= 15.0;
+        return true;
+      });
+
+      filtered.sort((a, b) => {
+        if (sortType === 'level-desc') {
+          return getMaxConstant(b) - getMaxConstant(a) || a.name.localeCompare(b.name);
+        }
+        if (sortType === 'level-asc') {
+          return getMaxConstant(a) - getMaxConstant(b) || a.name.localeCompare(b.name);
+        }
+        return a.name.localeCompare(b.name);
+      });
+
+      document.getElementById('status').innerHTML = `表示中: <strong>${filtered.length}</strong> / 全 ${allSongs.length} 曲`;
+      renderSongs(filtered);
     }
 
     function renderSongs(songs) {
@@ -62,14 +369,30 @@
       container.innerHTML = '';
 
       songs.forEach(song => {
+        const assetId = song.id.replace(/\.\d+$/, '');
+        const thumbUrl = `${REPO_RAW}/illustration/${encodeURIComponent(assetId)}.png`;
+
         const card = document.createElement('div');
         card.className = 'song-card';
+
+        const jacketWrap = document.createElement('div');
+        jacketWrap.className = 'jacket-wrap';
+        const img = document.createElement('img');
+        img.src = thumbUrl;
+        img.alt = song.name;
+        img.loading = 'lazy';
+        img.onerror = () => { img.style.display = 'none'; };
+        jacketWrap.appendChild(img);
+
+        const body = document.createElement('div');
+        body.className = 'song-body';
 
         const info = document.createElement('div');
         info.className = 'song-info';
         info.innerHTML = `
-          <div class="song-title">${escapeHtml(song.name)}</div>
-          <div class="song-composer">${escapeHtml(song.composer)}</div>
+          <div class="song-title" title="${escapeHtml(song.name)}">${escapeHtml(song.name)}</div>
+          <div class="song-composer" title="${escapeHtml(song.composer)}">${escapeHtml(song.composer)}</div>
+          <div class="song-meta">Illust: ${escapeHtml(song.illustrator || 'Unknown')}</div>
         `;
 
         const btnGroup = document.createElement('div');
@@ -85,8 +408,10 @@
           btnGroup.appendChild(btn);
         });
 
-        card.appendChild(info);
-        card.appendChild(btnGroup);
+        body.appendChild(info);
+        body.appendChild(btnGroup);
+        card.appendChild(jacketWrap);
+        card.appendChild(body);
         container.appendChild(card);
       });
     }
@@ -104,7 +429,7 @@
       const format = document.querySelector('input[name="format"]:checked').value;
       const originalText = btnElement.textContent;
       btnElement.disabled = true;
-      btnElement.textContent = "...";
+      btnElement.textContent = "取得中...";
 
       const chartId = song.id;
       const assetId = song.id.replace(/\.\d+$/, '');
@@ -128,12 +453,9 @@
         const charter = song.charters?.[diff] || 'Unknown';
         const illustrator = song.illustrator || 'Unknown';
 
-        // songs.json にある定数データを使用
         const rawLv = song.levels?.[diff] ?? '';
         const parsedLv = parseFloat(rawLv);
         const hasValidLv = !isNaN(parsedLv);
-
-        // 表示用は整数切り捨て（例: "AT Lv.17"）
         const levelText = hasValidLv ? `${diff} Lv.${Math.floor(parsedLv)}` : diff;
 
         const ymlLines = [
@@ -175,18 +497,9 @@
       return str.replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
     }
 
-    document.getElementById('search-input').addEventListener('input', (e) => {
-      const q = e.target.value.toLowerCase();
-      const filtered = allSongs.filter(s => {
-        const chartersStr = Object.values(s.charters || {}).join(' ').toLowerCase();
-        const levelsStr = Object.values(s.levels || {}).join(' ').toLowerCase();
-        return s.name.toLowerCase().includes(q) ||
-               s.composer.toLowerCase().includes(q) ||
-               chartersStr.includes(q) ||
-               levelsStr.includes(q);
-      });
-      renderSongs(filtered);
-    });
+    document.getElementById('search-input').addEventListener('input', updateView);
+    document.getElementById('filter-select').addEventListener('change', updateView);
+    document.getElementById('sort-select').addEventListener('change', updateView);
 
     init();
   </script>
