@@ -72,6 +72,52 @@
       -webkit-mask-image: radial-gradient(ellipse at 50% 35%, rgba(0, 0, 0, 0.95) 25%, rgba(0, 0, 0, 0.25) 100%);
       pointer-events: none;
     }
+    
+    /* 下から上へ波のように発光するパルスエフェクト */
+    .cyber-wave {
+      position: fixed;
+      inset: 0;
+      z-index: -1;
+      pointer-events: none;
+      background-image:
+        linear-gradient(rgba(56, 189, 248, 0.32) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(56, 189, 248, 0.32) 1px, transparent 1px);
+      background-size: 120px 120px;
+      mask-image: linear-gradient(
+        to top,
+        transparent 0%,
+        rgba(0, 0, 0, 0.9) 12%,
+        transparent 28%
+      );
+      -webkit-mask-image: linear-gradient(
+        to top,
+        transparent 0%,
+        rgba(0, 0, 0, 0.9) 12%,
+        transparent 28%
+      );
+      mask-size: 100% 250%;
+      -webkit-mask-size: 100% 250%;
+      animation: gridWaveUp 7s ease-in-out infinite;
+    }
+
+    @keyframes gridWaveUp {
+      0% {
+        mask-position: 0% 100%;
+        -webkit-mask-position: 0% 100%;
+        opacity: 0;
+      }
+      15% {
+        opacity: 1;
+      }
+      80% {
+        opacity: 0.85;
+      }
+      100% {
+        mask-position: 0% 0%;
+        -webkit-mask-position: 0% 0%;
+        opacity: 0;
+      }
+    }
 
     header {
       text-align: center;
@@ -370,6 +416,7 @@
   </style>
 </head>
 <body>
+  <div class="cyber-wave"></div>
   <header>
     <h1>Phigros Resource Downloader</h1>
     <div class="subtitle">音楽・譜面・ジャケットを一括パッケージ化（ZIP / PEZ）</div>
