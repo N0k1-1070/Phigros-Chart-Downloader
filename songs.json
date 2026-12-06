@@ -10,6 +10,12 @@
       "IN": "-JKy-",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "7.5",
+      "HD": "8.8",
+      "IN": "12.6",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -26,6 +32,12 @@
       "HD": "Su1fuR",
       "IN": "-StupiGGy- fixed by 晨",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "9.4",
+      "IN": "13.4",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -44,6 +56,12 @@
       "IN": "[RUFLUS]",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "9.2",
+      "IN": "15.6",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -61,6 +79,12 @@
       "IN": "晨 vs. 阿爽",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "10.6",
+      "IN": "15.1",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -77,6 +101,12 @@
       "HD": "4D45474142592B45",
       "IN": "4731474142592B45",
       "AT": "2B45524142592B45"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "11.6",
+      "IN": "16.3",
+      "AT": "17.3"
     },
     "difficulties": [
       "EZ",
@@ -96,6 +126,12 @@
       "IN": "啊0哒0咔0哟 & Dilated",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "2.5",
+      "HD": "8.4",
+      "IN": "14.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -112,6 +148,12 @@
       "HD": "ADKY",
       "IN": "XMT小咩兔 >w<",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "7.5",
+      "HD": "12.5",
+      "IN": "16.5",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -130,6 +172,12 @@
       "IN": "Barbarianerman & NerSAN in the ICU",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "9.4",
+      "IN": "14.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -146,6 +194,12 @@
       "HD": "Rikko from「PHIGROS MOON」",
       "IN": "Ner & 198 from 「PHIGROS MOON」",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "10.7",
+      "IN": "14.5",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -164,6 +218,12 @@
       "IN": "-Seek A Lnside Truth-",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "12.4",
+      "IN": "15.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -181,6 +241,12 @@
       "IN": "波硫二象性",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "9.7",
+      "IN": "14.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -197,6 +263,12 @@
       "HD": "騎士 vs. Knight",
       "IN": "Executor-X",
       "AT": "Apocalyptic Dissonance"
+    },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "12.4",
+      "IN": "16.3",
+      "AT": "17.2"
     },
     "difficulties": [
       "EZ",
@@ -216,6 +288,12 @@
       "IN": "MOTION 464.237",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "9.7",
+      "IN": "14.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -232,6 +310,12 @@
       "HD": "XMT小咩兔",
       "IN": "Hara小兔组",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "12.1",
+      "IN": "16.3",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -250,6 +334,12 @@
       "IN": "BarbariaNerSAN feat. Snorkel",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "10.4",
+      "IN": "15.3",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -266,6 +356,12 @@
       "HD": "After CHARTER",
       "IN": "After CHARTERS",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "10.6",
+      "IN": "15.8",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -284,6 +380,12 @@
       "IN": "Ary",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "8.9",
+      "IN": "14.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -300,6 +402,12 @@
       "HD": "Clutter",
       "IN": "Clutter",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "12.2",
+      "IN": "16.0",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -318,6 +426,12 @@
       "IN": "□MT in a XXXXXXXX",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "9.5",
+      "IN": "15.8",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -334,6 +448,12 @@
       "HD": "Heliodor",
       "IN": "Indigolite",
       "AT": "Ametrine"
+    },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "12.2",
+      "IN": "15.0",
+      "AT": "16.2"
     },
     "difficulties": [
       "EZ",
@@ -353,6 +473,12 @@
       "IN": "NerSAN vs. Ctymax as \"泥头鱼\"",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "9.8",
+      "IN": "15.6",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -369,6 +495,12 @@
       "HD": "Another M3",
       "IN": "NerSAN",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "9.3",
+      "IN": "13.6",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -387,6 +519,12 @@
       "IN": "TimiTini →\"X\"← 阿爽",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "2.5",
+      "HD": "9.6",
+      "IN": "13.3",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -403,6 +541,12 @@
       "HD": "Δ (M3d1uM vs. Salt)",
       "IN": "StupiGGy -The Origin-",
       "AT": "弧光"
+    },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "10.8",
+      "IN": "15.4",
+      "AT": "16.4"
     },
     "difficulties": [
       "EZ",
@@ -422,6 +566,12 @@
       "IN": "百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "8.8",
+      "IN": "13.3",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -438,6 +588,12 @@
       "HD": "StupiGGy",
       "IN": "StrayCat",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "8.1",
+      "IN": "13.3",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -456,6 +612,12 @@
       "IN": "Rikko & 198",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "8.6",
+      "IN": "13.5",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -473,6 +635,12 @@
       "IN": "NerSAN vs. 阿爽",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "10.4",
+      "IN": "14.1",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -489,6 +657,12 @@
       "HD": "Rft.",
       "IN": "Rft.",
       "AT": "artifact::<0x04, 0x53, 0x12>"
+    },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "10.0",
+      "IN": "15.6",
+      "AT": "16.9"
     },
     "difficulties": [
       "EZ",
@@ -508,6 +682,12 @@
       "IN": "阿爽 eat Ctymax",
       "AT": "StupiGGy"
     },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "9.5",
+      "IN": "15.0",
+      "AT": "16.4"
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -526,6 +706,12 @@
       "IN": "Salt & _鉄 inspired by 存在証明 [X]",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "9.4",
+      "IN": "14.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -542,6 +728,12 @@
       "HD": "ANGER&SORROW >^< LDA",
       "IN": "Affection&memories \\\\// Salt & Simon_Axis",
       "AT": "FORGET :: CLUTTER"
+    },
+    "levels": {
+      "EZ": "8.6",
+      "HD": "12.9",
+      "IN": "15.7",
+      "AT": "16.6"
     },
     "difficulties": [
       "EZ",
@@ -561,6 +753,12 @@
       "IN": "Salt",
       "AT": "XMT & Salt"
     },
+    "levels": {
+      "EZ": "2.0",
+      "HD": "8.2",
+      "IN": "13.2",
+      "AT": "16.6"
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -579,6 +777,12 @@
       "IN": "Barbarianerman vs. Snorkel",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "9.9",
+      "IN": "13.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -595,6 +799,12 @@
       "HD": "adky",
       "IN": "Salt & Uvernight",
       "AT": "魔王、大咩兔の兄 『大咩免』!!"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "10.2",
+      "IN": "15.9",
+      "AT": "16.8"
     },
     "difficulties": [
       "EZ",
@@ -614,6 +824,12 @@
       "IN": "Believe Ctymax & TimiTini",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "2.5",
+      "HD": "8.9",
+      "IN": "14.6",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -630,6 +846,12 @@
       "HD": "NerSAN",
       "IN": "縱連打の信者☆無極",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "11.1",
+      "IN": "15.3",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -648,6 +870,12 @@
       "IN": "百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "2.5",
+      "HD": "9.9",
+      "IN": "13.5",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -664,6 +892,12 @@
       "HD": "Salt & Barbarianerman",
       "IN": "SPΔDE & 倪尔qwq",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "11.2",
+      "IN": "14.9",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -682,6 +916,12 @@
       "IN": "Uvernight fixed by 百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "9.3",
+      "IN": "13.8",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -698,6 +938,12 @@
       "HD": "Barbarvillea",
       "IN": "Barbarvillea",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "8.3",
+      "IN": "13.2",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -716,6 +962,12 @@
       "IN": "孤独な騎士 Against 魔王、大咩兔",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "7.0",
+      "HD": "7.5",
+      "IN": "16.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -732,6 +984,12 @@
       "HD": "COLORFUL CTYMAX",
       "IN": "COLORFUL BLACK GAUSBON",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "9.3",
+      "IN": "14.8",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -750,6 +1008,12 @@
       "IN": "Brave Eaimo",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "11.4",
+      "IN": "14.6",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -766,6 +1030,12 @@
       "HD": "Barbarianerman",
       "IN": "百九十八 vs. Barbarianerman",
       "AT": "百九十八"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "11.5",
+      "IN": "14.1",
+      "AT": "14.9"
     },
     "difficulties": [
       "EZ",
@@ -785,6 +1055,12 @@
       "IN": "百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "9.5",
+      "IN": "14.5",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -801,6 +1077,12 @@
       "HD": "Clutter",
       "IN": "Su1fuR",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "8.6",
+      "IN": "13.3",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -819,6 +1101,12 @@
       "IN": "Burn Full Catcats vs. Ctymatch Girl",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "7.0",
+      "HD": "11.2",
+      "IN": "15.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -835,6 +1123,12 @@
       "HD": "Likey",
       "IN": "Ner ~ See you next time ~",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "9.1",
+      "IN": "14.8",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -853,6 +1147,12 @@
       "IN": "s.t.p.g.",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "12.2",
+      "IN": "15.9",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -869,6 +1169,12 @@
       "HD": "Su1fuR",
       "IN": "StupiGGy",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "10.9",
+      "IN": "14.7",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -887,6 +1193,12 @@
       "IN": "Eastern Ailuropoda Gang",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "11.3",
+      "IN": "14.5",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -903,6 +1215,12 @@
       "HD": "XMT小咩兔",
       "IN": "Ctymax vs. Barbarianerman",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "9.8",
+      "IN": "13.9",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -921,6 +1239,12 @@
       "IN": "時の希 & 百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "11.1",
+      "IN": "15.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -937,6 +1261,12 @@
       "HD": "阿爽『Destroy』",
       "IN": "NerSAN vs. 阿爽 『Collapse』",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "12.5",
+      "IN": "16.3",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -955,6 +1285,12 @@
       "IN": "Gausbon fixed by XMT",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "10.7",
+      "IN": "16.0",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -971,6 +1307,12 @@
       "HD": "M3d1uM",
       "IN": "Barbarianerman feat. Gausbon",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "10.3",
+      "IN": "14.4",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -989,6 +1331,12 @@
       "IN": "JKy",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "10.8",
+      "IN": "13.8",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1005,6 +1353,12 @@
       "HD": "Su2023fuR",
       "IN": "Salt",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "11.0",
+      "IN": "15.4",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -1023,6 +1377,12 @@
       "IN": "Barbarianerman vs. Alloces",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "2.0",
+      "HD": "6.0",
+      "IN": "12.5",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1039,6 +1399,12 @@
       "HD": "阿♪爽",
       "IN": "阿♪爽",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "7.0",
+      "IN": "12.6",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -1057,6 +1423,12 @@
       "IN": "Likey & Barbarianerman",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "10.5",
+      "IN": "13.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1073,6 +1445,12 @@
       "HD": "Clutter",
       "IN": "Gausbon vs. XMT小咩兔",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "10.6",
+      "IN": "15.7",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -1091,6 +1469,12 @@
       "IN": "Phigros Chart Team",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "11.3",
+      "IN": "15.6",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1108,6 +1492,12 @@
       "IN": "Likey feat. 198",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "2.5",
+      "HD": "8.0",
+      "IN": "13.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1124,6 +1514,12 @@
       "HD": "Ctymax",
       "IN": "Ctymax",
       "AT": "_鉄 (Isotope 59)"
+    },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "10.4",
+      "IN": "13.6",
+      "AT": "15.8"
     },
     "difficulties": [
       "EZ",
@@ -1143,6 +1539,12 @@
       "IN": "Salt",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "10.4",
+      "IN": "14.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1159,6 +1561,12 @@
       "HD": "無†極 fixed by Rikko",
       "IN": "無†極",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "7.5",
+      "HD": "12.6",
+      "IN": "16.4",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -1177,6 +1585,12 @@
       "IN": "Timi今天吃神马",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "10.5",
+      "IN": "15.1",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1193,6 +1607,12 @@
       "HD": "「HD」 Falsus",
       "IN": "「IN」 Falsus",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "11.8",
+      "IN": "15.1",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -1211,6 +1631,12 @@
       "IN": "Ctymax but 5 years later",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "9.9",
+      "IN": "13.6",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1227,6 +1653,12 @@
       "HD": "Barbarianerman",
       "IN": "Gausbon",
       "AT": "百九十八 feat. NerSAN"
+    },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "10.4",
+      "IN": "16.0",
+      "AT": "16.1"
     },
     "difficulties": [
       "EZ",
@@ -1246,6 +1678,12 @@
       "IN": "Rikko",
       "AT": "JKy vs StrayCat"
     },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "12.2",
+      "IN": "13.9",
+      "AT": "16.7"
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1264,6 +1702,12 @@
       "IN": "晨_鉄",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "7.0",
+      "HD": "10.9",
+      "IN": "15.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1280,6 +1724,12 @@
       "HD": "阿爽 fixed by Barbarianerman",
       "IN": "JKy",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "2.5",
+      "HD": "5.5",
+      "IN": "9.7",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -1298,6 +1748,12 @@
       "IN": "TangScend -Err0rederci-",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "11.8",
+      "IN": "14.5",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1314,6 +1770,12 @@
       "HD": "阿爽 fixed by Barbarianerman",
       "IN": "阿爽",
       "AT": "NerSAN & 百九十八"
+    },
+    "levels": {
+      "EZ": "1.5",
+      "HD": "3.5",
+      "IN": "8.3",
+      "AT": "13.4"
     },
     "difficulties": [
       "EZ",
@@ -1333,6 +1795,12 @@
       "IN": "Phigros Chart Team",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "12.3",
+      "IN": "14.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1349,6 +1817,12 @@
       "HD": "\"Creator\" ~ StupiGGy",
       "IN": "\"Demiurge\" ~ Dawn",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "1.5",
+      "HD": "7.5",
+      "IN": "11.8",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -1367,6 +1841,12 @@
       "IN": "Sillyp & Alloces",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "9.2",
+      "IN": "13.8",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1383,6 +1863,12 @@
       "HD": "Max(C,t,y)",
       "IN": "Absolute(6)",
       "AT": "Concat(Ramification,Richter)"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "11.4",
+      "IN": "15.6",
+      "AT": "16.9"
     },
     "difficulties": [
       "EZ",
@@ -1402,6 +1888,12 @@
       "IN": "Der Mut und der Richter",
       "AT": "Gegenmacht der Lords"
     },
+    "levels": {
+      "EZ": "7.0",
+      "HD": "12.0",
+      "IN": "16.1",
+      "AT": "17.5"
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1419,6 +1911,12 @@
       "HD": "{Devastation,Destruction}",
       "IN": "{Destruction}",
       "AT": "∅"
+    },
+    "levels": {
+      "EZ": "8.5",
+      "HD": "13.1",
+      "IN": "16.3",
+      "AT": "17.3"
     },
     "difficulties": [
       "EZ",
@@ -1438,6 +1936,12 @@
       "IN": "Retaliating Resolve \"反击的决意\"",
       "AT": "Ceaseless Signal \"不息的信号\""
     },
+    "levels": {
+      "EZ": "10.0",
+      "HD": "14.0",
+      "IN": "17.0",
+      "AT": "18.0"
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1456,6 +1960,12 @@
       "IN": "T∆TIØN",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "11.8",
+      "IN": "15.5",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1472,6 +1982,12 @@
       "HD": "COC",
       "IN": "Nr3_Official",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "11.1",
+      "IN": "15.8",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -1490,6 +2006,12 @@
       "IN": "Salt",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "9.6",
+      "IN": "13.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1506,6 +2028,12 @@
       "HD": "Salt",
       "IN": "Gausbon",
       "AT": "StupiGGy"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "10.8",
+      "IN": "15.3",
+      "AT": "16.7"
     },
     "difficulties": [
       "EZ",
@@ -1525,6 +2053,12 @@
       "IN": "Clutter",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "6.5",
+      "IN": "13.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1542,6 +2076,12 @@
       "IN": "Gausbon",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "10.3",
+      "IN": "14.8",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1558,6 +2098,12 @@
       "HD": "Doubt Ful",
       "IN": "Divination Fortune",
       "AT": "unDefined Future"
+    },
+    "levels": {
+      "EZ": "8.1",
+      "HD": "13.5",
+      "IN": "16.3",
+      "AT": "17.4"
     },
     "difficulties": [
       "EZ",
@@ -1577,6 +2123,12 @@
       "IN": "XMT小咩兔 vs. Barbarianerman",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "9.1",
+      "IN": "13.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1593,6 +2145,12 @@
       "HD": "XMT小咩兔",
       "IN": "XMT小咩兔",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "11.3",
+      "IN": "15.5",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -1611,6 +2169,12 @@
       "IN": "Gausbon",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "9.0",
+      "IN": "15.1",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1627,6 +2191,12 @@
       "HD": "Bear",
       "IN": "XMT & 198",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "7.0",
+      "HD": "10.3",
+      "IN": "13.6",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -1645,6 +2215,12 @@
       "IN": "NerSAN & 百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "9.2",
+      "IN": "14.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1661,6 +2237,12 @@
       "HD": "TimiTini",
       "IN": "XMT小咩兔",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "12.5",
+      "IN": "15.6",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -1679,6 +2261,12 @@
       "IN": "百九十八 feat. Likey",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "9.5",
+      "IN": "14.1",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1695,6 +2283,12 @@
       "HD": "百九十八",
       "IN": "百九十八",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "9.4",
+      "IN": "13.2",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -1713,6 +2307,12 @@
       "IN": "BarbariaNERman vs. JKy",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "7.0",
+      "HD": "10.6",
+      "IN": "14.8",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1729,6 +2329,12 @@
       "HD": "鲲",
       "IN": "鲲 fixed by 百九十八",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "7.5",
+      "IN": "14.2",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -1747,6 +2353,12 @@
       "IN": "Ctymax vs. 阿爽  fixed by B B M pow",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "11.5",
+      "IN": "14.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1763,6 +2375,12 @@
       "HD": "NerSANN",
       "IN": "NerSANNN",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "10.4",
+      "IN": "15.4",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -1781,6 +2399,12 @@
       "IN": "阿爽",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "2.5",
+      "HD": "8.3",
+      "IN": "13.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1797,6 +2421,12 @@
       "HD": "Crossing the Threshold",
       "IN": "Descending the Abyss",
       "AT": "Embracing the Madness"
+    },
+    "levels": {
+      "EZ": "8.8",
+      "HD": "13.7",
+      "IN": "16.8",
+      "AT": "17.6"
     },
     "difficulties": [
       "EZ",
@@ -1816,6 +2446,12 @@
       "IN": "Barbarianerman",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "7.5",
+      "IN": "12.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1832,6 +2468,12 @@
       "HD": "M3d1uM",
       "IN": "JKy",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "9.6",
+      "IN": "13.5",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -1850,6 +2492,12 @@
       "IN": "Salt feat. Ner -an evanescent reality-",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "12.6",
+      "IN": "15.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1866,6 +2514,12 @@
       "HD": "Orbital Velocity: 11.200 km/s",
       "IN": "Orbital Velocity: 16.700 km/s",
       "AT": "Orbital Velocity:  ■■■ km/s"
+    },
+    "levels": {
+      "EZ": "8.7",
+      "HD": "13.4",
+      "IN": "16.9",
+      "AT": "17.9"
     },
     "difficulties": [
       "EZ",
@@ -1885,6 +2539,12 @@
       "IN": "Gino",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "12.1",
+      "IN": "15.6",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1901,6 +2561,12 @@
       "HD": "Barbarianerman",
       "IN": "Barbarianerman vs. Uvernight",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "11.0",
+      "IN": "14.1",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -1919,6 +2585,12 @@
       "IN": "Find_Ctymax fixed by 百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "10.5",
+      "IN": "14.3",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1935,6 +2607,12 @@
       "HD": "OPENING/Level R",
       "IN": "Salt",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "10.9",
+      "IN": "14.5",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -1953,6 +2631,12 @@
       "IN": "Clutter Echo",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "9.8",
+      "IN": "14.9",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -1969,6 +2653,12 @@
       "HD": "Su1fuR",
       "IN": "逆天使の悪魔 【Likey】",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "10.9",
+      "IN": "16.3",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -1987,6 +2677,12 @@
       "IN": "<= Noblesse Jeitie =>",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "7.0",
+      "HD": "10.9",
+      "IN": "15.3",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2003,6 +2699,12 @@
       "HD": "SantR",
       "IN": "Likey & Gausbon",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "10.6",
+      "IN": "14.6",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2021,6 +2723,12 @@
       "IN": "百九十八 busting 阿爽",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "9.7",
+      "IN": "14.6",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2037,6 +2745,12 @@
       "HD": "Knight",
       "IN": "AUTO. SHOOTER. fixed by Ctymax",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "9.0",
+      "IN": "14.9",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2055,6 +2769,12 @@
       "IN": "Future BarbarXMT",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "11.0",
+      "IN": "14.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2071,6 +2791,12 @@
       "HD": "B.B.M.",
       "IN": "A.S.H.",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "9.9",
+      "IN": "15.8",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2089,6 +2815,12 @@
       "IN": "JKy",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "10.7",
+      "IN": "14.1",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2105,6 +2837,12 @@
       "HD": "StupiGGy",
       "IN": "StupiGGy",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "10.7",
+      "IN": "13.8",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2123,6 +2861,12 @@
       "IN": "Barbarianerman vs. NerSAN",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "1.0",
+      "HD": "6.5",
+      "IN": "12.6",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2139,6 +2883,12 @@
       "HD": "Gausbounce",
       "IN": "Ctymax vs. Gausbounce",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "7.5",
+      "HD": "11.9",
+      "IN": "14.5",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2157,6 +2907,12 @@
       "IN": "晨",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "7.5",
+      "HD": "8.7",
+      "IN": "15.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2173,6 +2929,12 @@
       "HD": "阿爽",
       "IN": "Ctymax vs. 阿爽",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "8.5",
+      "IN": "16.0",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2191,6 +2953,12 @@
       "IN": "百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "10.0",
+      "IN": "14.3",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2207,6 +2975,12 @@
       "HD": "StupiGGy",
       "IN": "StupiGGy vs. 阿爽",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "11.4",
+      "IN": "14.9",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2225,6 +2999,12 @@
       "IN": "WhiteCat.",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "8.9",
+      "IN": "13.8",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2241,6 +3021,12 @@
       "HD": "Akko",
       "IN": "「Barbarianerman AKA. Alloces」Revive",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "11.5",
+      "IN": "16.6",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2259,6 +3045,12 @@
       "IN": "Two skunks (Ctymax and 晨) in Africa shouting WAHHHHHH!",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "8.4",
+      "IN": "14.6",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2275,6 +3067,12 @@
       "HD": "NerSAN",
       "IN": "阿爽",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "11.0",
+      "IN": "14.8",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2293,6 +3091,12 @@
       "IN": "jeitie gets sent to the sun",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "9.1",
+      "IN": "14.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2309,6 +3113,12 @@
       "HD": "Nothing But Likey",
       "IN": "Nothing But Ner & Pcat",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "11.6",
+      "IN": "15.7",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2327,6 +3137,12 @@
       "IN": "CN_115+TangScend",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "8.0",
+      "IN": "12.9",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2343,6 +3159,12 @@
       "HD": "COC",
       "IN": "Su1fuR",
       "AT": "[该用户已被禁言]"
+    },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "11.6",
+      "IN": "15.4",
+      "AT": "17.1"
     },
     "difficulties": [
       "EZ",
@@ -2362,6 +3184,12 @@
       "IN": "Likey & 百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "1.5",
+      "HD": "9.2",
+      "IN": "13.5",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2378,6 +3206,12 @@
       "HD": "平川の剣『士』",
       "IN": "夜明の剣『靈』",
       "AT": "断罪の剣『神』"
+    },
+    "levels": {
+      "EZ": "7.5",
+      "HD": "12.2",
+      "IN": "16.1",
+      "AT": "17.4"
     },
     "difficulties": [
       "EZ",
@@ -2397,6 +3231,12 @@
       "IN": "XMT小咩兔 vs. 上班睡大觉_Sleepyhead",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "10.5",
+      "IN": "15.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2413,6 +3253,12 @@
       "HD": "Fractwist  - Helabot",
       "IN": "Turbulax - Simon_Axis & Stray_Cat",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "10.2",
+      "IN": "15.3",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2431,6 +3277,12 @@
       "IN": "Magazet wanders within StR-1",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "7.0",
+      "HD": "12.1",
+      "IN": "16.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2447,6 +3299,12 @@
       "HD": "Salt & Barbarianerman",
       "IN": "Likey affected by Ancestral Xhronicle",
       "AT": "上班睡大觉_Sleepyhead"
+    },
+    "levels": {
+      "EZ": "7.0",
+      "HD": "11.5",
+      "IN": "15.3",
+      "AT": "16.5"
     },
     "difficulties": [
       "EZ",
@@ -2466,6 +3324,12 @@
       "IN": "JKy, the inferior",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "7.0",
+      "HD": "7.5",
+      "IN": "14.6",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2482,6 +3346,12 @@
       "HD": "while(TangScend>=TangScend);",
       "IN": "while(TangScend==TangScend);",
       "AT": "while(TangScend=TangScend);"
+    },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "12.3",
+      "IN": "14.8",
+      "AT": "16.9"
     },
     "difficulties": [
       "EZ",
@@ -2501,6 +3371,12 @@
       "IN": "晨 vs. 阿爽",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "8.4",
+      "IN": "13.9",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2518,6 +3394,12 @@
       "IN": "Arenn Saki vs. NerSAN",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "2.5",
+      "HD": "7.0",
+      "IN": "11.6",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2530,6 +3412,7 @@
     "composer": "Unknown",
     "illustrator": "Unknown",
     "charters": {},
+    "levels": {},
     "difficulties": [
       "EZ"
     ]
@@ -2544,6 +3427,12 @@
       "HD": "ɹǝʇʇnlƆ",
       "IN": "ƃuɐnɥs∀ .sʌ uoqsnɐ⅁",
       "AT": "ʇǝzɐɓɐW"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "11.2",
+      "IN": "15.5",
+      "AT": "16.5"
     },
     "difficulties": [
       "EZ",
@@ -2563,6 +3452,12 @@
       "IN": "Su1fuR -All about YOU & ME-",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "10.0",
+      "IN": "13.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2579,6 +3474,12 @@
       "HD": "鲲&百九十八",
       "IN": "鲲&百九十八",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "8.7",
+      "IN": "13.4",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2597,6 +3498,12 @@
       "IN": "C.Max (PBM)",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "8.4",
+      "IN": "15.9",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2613,6 +3520,12 @@
       "HD": "NerSAN",
       "IN": "Snorkel vs. NerSAN",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "12.4",
+      "IN": "15.8",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2631,6 +3544,12 @@
       "IN": "Ner＜Jazz for your soul .)",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "8.2",
+      "IN": "13.0",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2647,6 +3566,12 @@
       "HD": "XMT小咩兔 & Myna",
       "IN": "StupiGGy fixed by 百九十八",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "11.8",
+      "IN": "14.0",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2665,6 +3590,12 @@
       "IN": "N\\erry Xmas 2024",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "10.2",
+      "IN": "14.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2681,6 +3612,12 @@
       "HD": "HD R.esolution",
       "IN": "Sempiternal Fxxxxxx Resolution!",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "8.0",
+      "HD": "13.4",
+      "IN": "16.4",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2699,6 +3636,12 @@
       "IN": "Likey",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "9.6",
+      "IN": "14.3",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2715,6 +3658,12 @@
       "HD": "VikingNexus",
       "IN": "198 in Kowloon",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "11.4",
+      "IN": "15.6",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2733,6 +3682,12 @@
       "IN": "Likey -For an old friend-",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "9.0",
+      "IN": "12.3",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2749,6 +3704,12 @@
       "HD": "亚树见希子 & 百九十八",
       "IN": "亚树见希子 & 百九十八",
       "AT": "WinterPT & Rikko"
+    },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "8.9",
+      "IN": "12.7",
+      "AT": "15.0"
     },
     "difficulties": [
       "EZ",
@@ -2768,6 +3729,12 @@
       "IN": "百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "11.9",
+      "IN": "14.9",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2784,6 +3751,12 @@
       "HD": "Motorcoach",
       "IN": "Monorail",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "9.7",
+      "IN": "13.5",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2802,6 +3775,12 @@
       "IN": "Pcat & 百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "11.0",
+      "IN": "14.5",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2818,6 +3797,12 @@
       "HD": "Uvernight",
       "IN": "百九十八",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "10.5",
+      "IN": "14.4",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2836,6 +3821,12 @@
       "IN": "光る星",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "10.7",
+      "IN": "15.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2852,6 +3843,12 @@
       "HD": "Arenn Saki as \"myStery\"",
       "IN": "XMT as \"eX-MentalisT\"",
       "AT": "CN_115 as \"prediCameNt\""
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "11.1",
+      "IN": "16.1",
+      "AT": "16.5"
     },
     "difficulties": [
       "EZ",
@@ -2871,6 +3868,12 @@
       "IN": "Ctymax vs. 晨",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "11.3",
+      "IN": "14.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2887,6 +3890,12 @@
       "HD": "Likey",
       "IN": "Gausbon feat. 迟戈&野从",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "9.1",
+      "IN": "14.6",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2905,6 +3914,12 @@
       "IN": "百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "2.0",
+      "HD": "10.3",
+      "IN": "13.9",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2922,6 +3937,12 @@
       "IN": "Ctymax",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "11.3",
+      "IN": "14.9",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2938,6 +3959,12 @@
       "HD": "■■o■elia's l",
       "IN": "Geo■elia's lov",
       "AT": "Geopelia's love 2u"
+    },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "13.2",
+      "IN": "15.6",
+      "AT": "16.5"
     },
     "difficulties": [
       "EZ",
@@ -2957,6 +3984,12 @@
       "IN": "百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "10.5",
+      "IN": "14.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -2973,6 +4006,12 @@
       "HD": "奇跡の希",
       "IN": "奇跡の希 feat. 奇跡の従",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "7.5",
+      "IN": "13.1",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -2991,6 +4030,12 @@
       "IN": "StupiGGy vs. 百九十八 ft. 野从",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "9.3",
+      "IN": "14.3",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3007,6 +4052,12 @@
       "HD": "Cty moyules",
       "IN": "Pat Brick Man Mr.C",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "10.4",
+      "IN": "14.9",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3025,6 +4076,12 @@
       "IN": "Gausbon ~ See you next time ~",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "8.7",
+      "IN": "12.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3041,6 +4098,12 @@
       "HD": "StupiGGy",
       "IN": "森德雷斯 vs. 百九十八",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "1.5",
+      "HD": "12.0",
+      "IN": "15.6",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3059,6 +4122,12 @@
       "IN": "NerSAN",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "9.3",
+      "IN": "14.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3075,6 +4144,12 @@
       "HD": "StR-1 watches Ctyfilm",
       "IN": "LuminousGausbon",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "10.6",
+      "IN": "14.3",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3093,6 +4168,12 @@
       "IN": "晨 vs. Ctymax",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "7.0",
+      "HD": "10.9",
+      "IN": "15.5",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3109,6 +4190,12 @@
       "HD": "IUIsauce",
       "IN": "StR-1",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "10.1",
+      "IN": "16.1",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3127,6 +4214,12 @@
       "IN": "分化者 fixed by Barbarianerman",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "11.6",
+      "IN": "16.1",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3143,6 +4236,12 @@
       "HD": "M3d1uM",
       "IN": "Pat Brick Man Mr.N feat. Ner of Time",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "11.2",
+      "IN": "14.3",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3161,6 +4260,12 @@
       "IN": "HCC!!!",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "2.0",
+      "HD": "8.6",
+      "IN": "13.1",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3177,6 +4282,12 @@
       "HD": "Akko",
       "IN": "MAS",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "8.6",
+      "IN": "15.2",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3195,6 +4306,12 @@
       "IN": "NerSAN feat. Takanashi Rikko",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "9.6",
+      "IN": "15.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3211,6 +4328,12 @@
       "HD": "BlindForest 『Observing』",
       "IN": "Jeitie & CorruptedEntity 『Hollow』",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "10.6",
+      "IN": "15.6",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3229,6 +4352,12 @@
       "IN": "StrayCat",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "1.0",
+      "HD": "9.3",
+      "IN": "14.5",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3245,6 +4374,12 @@
       "HD": "StR-1",
       "IN": "Uvernight fixed by StR-1",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "8.5",
+      "IN": "13.7",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3263,6 +4398,12 @@
       "IN": "Jeitie",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "12.3",
+      "IN": "15.9",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3279,6 +4420,12 @@
       "HD": "Barianic Baradise",
       "IN": "Su1fuR -FAISEURS DE PANIQUE-",
       "AT": "StR-1"
+    },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "11.5",
+      "IN": "15.5",
+      "AT": "16.6"
     },
     "difficulties": [
       "EZ",
@@ -3298,6 +4445,12 @@
       "IN": "HaraKuma",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "7.0",
+      "HD": "10.9",
+      "IN": "14.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3314,6 +4467,12 @@
       "HD": "Rain | Rewrites",
       "IN": "Silence | Us",
       "AT": "Return | Petrichor"
+    },
+    "levels": {
+      "EZ": "7.5",
+      "HD": "13.8",
+      "IN": "16.5",
+      "AT": "17.5"
     },
     "difficulties": [
       "EZ",
@@ -3333,6 +4492,12 @@
       "IN": "NerSAN",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "9.7",
+      "IN": "15.3",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3349,6 +4514,12 @@
       "HD": "&ikko",
       "IN": "1÷98",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "9.9",
+      "IN": "15.7",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3367,6 +4538,12 @@
       "IN": "晨",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "10.7",
+      "IN": "15.3",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3383,6 +4560,12 @@
       "HD": "完璧 × 北星",
       "IN": "-NerSAN & Su1fuR-",
       "AT": "THE LAST 198"
+    },
+    "levels": {
+      "EZ": "7.5",
+      "HD": "12.9",
+      "IN": "16.0",
+      "AT": "16.6"
     },
     "difficulties": [
       "EZ",
@@ -3402,6 +4585,12 @@
       "IN": "Gausbon",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "9.7",
+      "IN": "15.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3419,6 +4608,12 @@
       "IN": "IMD_0b0110",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "11.2",
+      "IN": "15.0",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3435,6 +4630,12 @@
       "HD": "Rikko EXPERT Life:999",
       "IN": "Gausbon",
       "AT": "Salt feat. M3ow"
+    },
+    "levels": {
+      "EZ": "7.0",
+      "HD": "13.3",
+      "IN": "16.3",
+      "AT": "17.4"
     },
     "difficulties": [
       "EZ",
@@ -3454,6 +4655,12 @@
       "IN": "XMT小咩兔",
       "AT": "Яadiance"
     },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "11.9",
+      "IN": "14.1",
+      "AT": "15.6"
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3472,6 +4679,12 @@
       "IN": "HaraKuma",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "9.4",
+      "IN": "12.9",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3488,6 +4701,12 @@
       "HD": "StupiGGy",
       "IN": "Raiky Season",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "10.7",
+      "IN": "14.2",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3506,6 +4725,12 @@
       "IN": "Simon_Axis•騎士•StR-1",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "10.4",
+      "IN": "14.8",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3522,6 +4747,12 @@
       "HD": "IMD_6",
       "IN": "_鉄",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "12.2",
+      "IN": "14.7",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3540,6 +4771,12 @@
       "IN": "_鉄",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "12.2",
+      "IN": "14.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3556,6 +4793,12 @@
       "HD": "IMD_6",
       "IN": "_鉄",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "12.2",
+      "IN": "14.7",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3574,6 +4817,12 @@
       "IN": "_鉄",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "12.2",
+      "IN": "14.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3590,6 +4839,12 @@
       "HD": "IMD_6",
       "IN": "_鉄",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "12.2",
+      "IN": "14.7",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3608,6 +4863,12 @@
       "IN": "_鉄",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "12.2",
+      "IN": "14.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3624,6 +4885,12 @@
       "HD": "IMD_6",
       "IN": "_鉄",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "12.2",
+      "IN": "14.7",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3642,6 +4909,12 @@
       "IN": "NerSAN & 百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "11.7",
+      "IN": "14.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3659,6 +4932,12 @@
       "IN": "Gausbon & StupiGGy",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "12.0",
+      "IN": "15.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3675,6 +4954,12 @@
       "HD": "Barbarianerman, Main theme within the somnium",
       "IN": "Latency, Finale of the dream",
       "AT": "XMT, Encore after the end"
+    },
+    "levels": {
+      "EZ": "7.5",
+      "HD": "13.0",
+      "IN": "15.9",
+      "AT": "16.9"
     },
     "difficulties": [
       "EZ",
@@ -3694,6 +4979,12 @@
       "IN": "NerSAN",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "10.2",
+      "IN": "13.8",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3710,6 +5001,12 @@
       "HD": "百九十八",
       "IN": "百九十八",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "11.7",
+      "IN": "15.1",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3728,6 +5025,12 @@
       "IN": "Clutter vs. Salt",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "8.4",
+      "IN": "14.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3744,6 +5047,12 @@
       "HD": "其二 向前迈进的理由",
       "IN": "其三 我所存在的证明",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "11.2",
+      "IN": "16.1",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3762,6 +5071,12 @@
       "IN": "Ner as \"SPΔDE\"",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "11.6",
+      "IN": "16.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3778,6 +5093,12 @@
       "HD": "StR-1 & 右果_Ary",
       "IN": "Simon_Axis vs. Likey [Respect Ner as \"SP∆DE\"]",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "11.3",
+      "IN": "16.2",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3796,6 +5117,12 @@
       "IN": "撕裂者『Alloces vs. Shin』",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "11.7",
+      "IN": "15.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3812,6 +5139,12 @@
       "HD": "RDRT -p 20:02:21",
       "IN": "RDRT -p 20:08:31",
       "AT": "RWND -p 16493:62786:92551"
+    },
+    "levels": {
+      "EZ": "7.0",
+      "HD": "12.7",
+      "IN": "16.1",
+      "AT": "17.6"
     },
     "difficulties": [
       "EZ",
@@ -3831,6 +5164,12 @@
       "IN": "阿爽 vs. Ctymax -Haose 垃圾-",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "9.4",
+      "IN": "13.1",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3847,6 +5186,12 @@
       "HD": "B.A.R.B.A.R.I.A.N.E.R.M.A.N.",
       "IN": "L.I.K.E.Y.",
       "AT": "N.E.R.1.9.8."
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "9.9",
+      "IN": "14.3",
+      "AT": "16.2"
     },
     "difficulties": [
       "EZ",
@@ -3866,6 +5211,12 @@
       "IN": "''-1''",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "10.6",
+      "IN": "15.1",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3882,6 +5233,12 @@
       "HD": "迟戈 vs. Likey",
       "IN": "NerSAN",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "10.2",
+      "IN": "14.7",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3900,6 +5257,12 @@
       "IN": "A.S.H&晨",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "10.1",
+      "IN": "15.1",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3916,6 +5279,12 @@
       "HD": "晨",
       "IN": "Sillyp vs. 晨",
       "AT": "J0(_)I2|\\|3y'5 3|\\||)"
+    },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "10.5",
+      "IN": "14.6",
+      "AT": "16.2"
     },
     "difficulties": [
       "EZ",
@@ -3935,6 +5304,12 @@
       "IN": "人外侵略地球计划",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "8.8",
+      "IN": "13.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3951,6 +5326,12 @@
       "HD": "Su1fuR",
       "IN": "Salt & Uvernight",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "9.7",
+      "IN": "14.6",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -3969,6 +5350,12 @@
       "IN": "Bσrbσriσn∑rmσn.∑x∑",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "10.5",
+      "IN": "15.8",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -3985,6 +5372,12 @@
       "HD": "XMT is silvery, 小咩兔 is silvery",
       "IN": "Hara is golden, Kuma is golden",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "9.3",
+      "IN": "15.7",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -4003,6 +5396,12 @@
       "IN": "The Waltz of Snow",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "8.3",
+      "IN": "12.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4019,6 +5418,12 @@
       "HD": "VikingNexus",
       "IN": "VikingNexus",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "10.3",
+      "IN": "13.4",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -4037,6 +5442,12 @@
       "IN": "Salt",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "9.5",
+      "IN": "14.6",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4053,6 +5464,12 @@
       "HD": "Salt",
       "IN": "St2.1GHz -Før The Pigeons-",
       "AT": "ø"
+    },
+    "levels": {
+      "EZ": "7.5",
+      "HD": "12.8",
+      "IN": "16.0",
+      "AT": "16.8"
     },
     "difficulties": [
       "EZ",
@@ -4072,6 +5489,12 @@
       "IN": "Sparkle Ctymax fixed by 百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "9.2",
+      "IN": "12.8",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4088,6 +5511,12 @@
       "HD": "無極☆雷鳴 ~ ♫死の序曲♫",
       "IN": "無極☆雷鳴 ~ ♫死の序曲♫",
       "AT": "無極☆雷鳴 ~ ♫死の序曲♫"
+    },
+    "levels": {
+      "EZ": "8.2",
+      "HD": "12.9",
+      "IN": "15.5",
+      "AT": "16.7"
     },
     "difficulties": [
       "EZ",
@@ -4107,6 +5536,12 @@
       "IN": "Ctymax vs. 百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "10.3",
+      "IN": "14.0",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4124,6 +5559,12 @@
       "IN": "Likey >IT'S SHOWTIME!",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "9.9",
+      "IN": "14.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4140,6 +5581,12 @@
       "HD": "Su1fuR vs. Simon_Axis",
       "IN": "曦枢 vs. 鎏光 -Lv.70 LEAF-",
       "AT": "完璧 vs. 癒株 -Autumn Memory-"
+    },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "12.3",
+      "IN": "16.5",
+      "AT": "17.2"
     },
     "difficulties": [
       "EZ",
@@ -4159,6 +5606,12 @@
       "IN": "NerSAN",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "11.4",
+      "IN": "15.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4175,6 +5628,12 @@
       "HD": "Phigros Chart Team",
       "IN": "Phigros Chart Team",
       "AT": "Phigros Chart Team"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "11.4",
+      "IN": "16.3",
+      "AT": "17.3"
     },
     "difficulties": [
       "EZ",
@@ -4194,6 +5653,12 @@
       "IN": "ST AS is XMT",
       "AT": "百九十八"
     },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "10.1",
+      "IN": "15.3",
+      "AT": "16.7"
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4212,6 +5677,12 @@
       "IN": "百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "7.0",
+      "IN": "12.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4229,6 +5700,12 @@
       "IN": "Swing Salt ♪",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "9.1",
+      "IN": "15.5",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4245,6 +5722,12 @@
       "HD": "迟戈 vs. Likey",
       "IN": "CTYMAX ????",
       "AT": "TECHNOXMT vs. LATENCYPOLIS"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "10.2",
+      "IN": "14.1",
+      "AT": "15.9"
     },
     "difficulties": [
       "EZ",
@@ -4264,6 +5747,12 @@
       "IN": "Gausbon vs. 阿爽",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "11.5",
+      "IN": "15.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4280,6 +5769,12 @@
       "HD": "Alloces",
       "IN": "Ctymax drives in BlindForest",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "9.0",
+      "IN": "14.0",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -4298,6 +5793,12 @@
       "IN": "百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "9.6",
+      "IN": "14.8",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4314,6 +5815,12 @@
       "HD": "¯EASY",
       "IN": "Uvernight from CYTUS II",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "9.9",
+      "IN": "13.6",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -4332,6 +5839,12 @@
       "IN": "Uvernight & Su1fuR",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "10.7",
+      "IN": "15.3",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4348,6 +5861,12 @@
       "HD": "Barbarianerman",
       "IN": "Likey & 198ar",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "10.1",
+      "IN": "13.6",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -4366,6 +5885,12 @@
       "IN": "Barbarianerman",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "1.5",
+      "HD": "7.0",
+      "IN": "14.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4382,6 +5907,12 @@
       "HD": "Barbarianerman & Regret",
       "IN": "TimiTini & HaraKuma",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "10.3",
+      "IN": "15.0",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -4400,6 +5931,12 @@
       "IN": "Warning: XMT is infected by Trojan!!",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "10.8",
+      "IN": "15.0",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4416,6 +5953,12 @@
       "HD": "turn back to the antemundane realm,",
       "IN": "go back to the -",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "11.9",
+      "IN": "15.8",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -4434,6 +5977,12 @@
       "IN": "Barbarianerman vs. HaraKuma",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "12.0",
+      "IN": "13.9",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4450,6 +5999,12 @@
       "HD": "CorruptedEntity & 野从",
       "IN": "_鉄",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "10.8",
+      "IN": "15.5",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -4468,6 +6023,12 @@
       "IN": "vesper/straycat",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "12.7",
+      "IN": "15.8",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4485,6 +6046,12 @@
       "IN": "Salt",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "7.0",
+      "HD": "12.7",
+      "IN": "16.5",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4501,6 +6068,12 @@
       "HD": "Rikko",
       "IN": "Ctymax in a volcano, very delicious",
       "AT": "Alloces"
+    },
+    "levels": {
+      "EZ": "7.5",
+      "HD": "12.1",
+      "IN": "14.7",
+      "AT": "16.6"
     },
     "difficulties": [
       "EZ",
@@ -4520,6 +6093,12 @@
       "IN": "乱流に巻き込まれ",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "9.5",
+      "IN": "13.6",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4537,6 +6116,12 @@
       "IN": "百九十八 vs. Barbarianerman",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "9.4",
+      "IN": "13.9",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4553,6 +6138,12 @@
       "HD": "欢迎回到 Phigros！",
       "IN": "欢迎回到 Phigros！",
       "AT": "欢迎回到 Phigros！"
+    },
+    "levels": {
+      "EZ": "0.5",
+      "HD": "11.5",
+      "IN": "16.1",
+      "AT": "17.1"
     },
     "difficulties": [
       "EZ",
@@ -4572,6 +6163,12 @@
       "IN": "百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "8.2",
+      "IN": "13.3",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4588,6 +6185,12 @@
       "HD": "with U",
       "IN": "with U",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "9.1",
+      "IN": "13.5",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -4606,6 +6209,12 @@
       "IN": "Xlutter guided by three Oaths",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "8.5",
+      "IN": "14.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4622,6 +6231,12 @@
       "HD": "Skuwo",
       "IN": "Skuwo",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "12.6",
+      "IN": "14.9",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -4640,6 +6255,12 @@
       "IN": "Su1fuRikko",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "2.5",
+      "HD": "9.8",
+      "IN": "14.8",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4657,6 +6278,12 @@
       "IN": "Sillyp vs. 阿爽",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "10.8",
+      "IN": "14.0",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4673,6 +6300,12 @@
       "HD": "M3d1uM",
       "IN": "We are the Miserable",
       "AT": "Pat Brick Man Mr.C & Mr.B"
+    },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "11.7",
+      "IN": "14.1",
+      "AT": "15.8"
     },
     "difficulties": [
       "EZ",
@@ -4692,6 +6325,12 @@
       "IN": "Jαckψ feat. Βαρβαροςαντρας",
       "AT": "上班摸大鱼 a.k.a. 海洋咩兔"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "8.8",
+      "IN": "12.8",
+      "AT": "16.2"
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4710,6 +6349,12 @@
       "IN": "TangScend",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "11.7",
+      "IN": "14.6",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4726,6 +6371,12 @@
       "HD": "XMT小咩兔",
       "IN": "弧光 With Opposition",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "8.7",
+      "IN": "14.2",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -4744,6 +6395,12 @@
       "IN": "小咩兔、参上",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "9.2",
+      "IN": "15.0",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4760,6 +6417,12 @@
       "HD": "Alloces feat. Uvernight",
       "IN": "Alloces",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "11.5",
+      "IN": "15.7",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -4778,6 +6441,12 @@
       "IN": "ネルサン (I make charts slowly)",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "1.5",
+      "HD": "9.2",
+      "IN": "12.5",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4794,6 +6463,12 @@
       "HD": "merry XM AS",
       "IN": "NerSANTA vs. BarbarianerSLEDGE",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "8.5",
+      "IN": "14.5",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -4812,6 +6487,12 @@
       "IN": "クラッタ・アナザー・ラウンド",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "9.8",
+      "IN": "14.3",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4829,6 +6510,12 @@
       "IN": "Ctymax respect for STAR TRACK in 2008",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.0",
+      "HD": "8.3",
+      "IN": "13.5",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4845,6 +6532,12 @@
       "HD": "the end of ache.",
       "IN": "the end of this.",
       "AT": "the end of ever."
+    },
+    "levels": {
+      "EZ": "9.0",
+      "HD": "13.9",
+      "IN": "16.7",
+      "AT": "17.9"
     },
     "difficulties": [
       "EZ",
@@ -4864,6 +6557,12 @@
       "IN": "さるふるふるさ",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "12.3",
+      "IN": "15.9",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4880,6 +6579,12 @@
       "HD": "阿爽 fixed by Barbarinerman",
       "IN": "阿爽",
       "AT": "阿爽"
+    },
+    "levels": {
+      "EZ": "2.0",
+      "HD": "6.5",
+      "IN": "11.1",
+      "AT": "15.4"
     },
     "difficulties": [
       "EZ",
@@ -4899,6 +6604,12 @@
       "IN": "猫の信 & 百九十八",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "9.5",
+      "IN": "13.0",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4915,6 +6626,12 @@
       "HD": "Magazet",
       "IN": "Salt",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "8.5",
+      "IN": "13.6",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -4933,6 +6650,12 @@
       "IN": "StR☆1",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "2.0",
+      "HD": "7.5",
+      "IN": "13.2",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4949,6 +6672,12 @@
       "HD": "Cloud Catcats",
       "IN": "云正太",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "2.0",
+      "HD": "8.9",
+      "IN": "12.8",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -4967,6 +6696,12 @@
       "IN": "杂波不是杂啵，野从不是野丛",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "2.5",
+      "HD": "8.3",
+      "IN": "13.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -4983,6 +6718,12 @@
       "HD": "Catcats & 百九十八 fixed by Clutter",
       "IN": "Catcats & 百九十八",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "2.0",
+      "HD": "7.5",
+      "IN": "12.4",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -5001,6 +6742,12 @@
       "IN": "_鉄咩兔",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "9.3",
+      "IN": "13.9",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5017,6 +6764,12 @@
       "HD": "実戦 with Rikko",
       "IN": "Salt & Barbarianerman",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "12.1",
+      "IN": "15.5",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -5035,6 +6788,12 @@
       "IN": "Spy-Simon_Axis | Spy-騎士",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "11.8",
+      "IN": "15.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5051,6 +6810,12 @@
       "HD": "Where are Ctymax and 阿爽?",
       "IN": "Salt",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "8.6",
+      "IN": "14.1",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -5069,6 +6834,12 @@
       "IN": "浪の降る日に",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "2.5",
+      "HD": "9.8",
+      "IN": "16.6",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5085,6 +6856,12 @@
       "HD": "Eaimo fixed by NerSAN",
       "IN": "Eaimo vs. CtyNer dancing wildly",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "11.8",
+      "IN": "15.1",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -5103,6 +6880,12 @@
       "IN": "～漂泊者～凹酱",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "10.2",
+      "IN": "13.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5120,6 +6903,12 @@
       "IN": "奥術 ~The Empery~",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "11.6",
+      "IN": "15.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5136,6 +6925,12 @@
       "HD": "COC",
       "IN": "M3d1uM",
       "AT": "imd visual charter \"Rikko\" since 2014"
+    },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "9.6",
+      "IN": "15.2",
+      "AT": "17.0"
     },
     "difficulties": [
       "EZ",
@@ -5155,6 +6950,12 @@
       "IN": "Su1fuR、快斬！",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "10.1",
+      "IN": "14.8",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5171,6 +6972,12 @@
       "HD": "HaraKuma",
       "IN": "Barbarianerman feat. 晨",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "7.0",
+      "HD": "11.9",
+      "IN": "13.8",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -5189,6 +6996,12 @@
       "IN": "OPCII_0584_X",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "12.5",
+      "IN": "16.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5205,6 +7018,12 @@
       "HD": "打打だいずファンクラブ会長 -- Likey！！！",
       "IN": "打打だいずファンクラブ会長 -- Likey！！！",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "8.1",
+      "IN": "14.5",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -5223,6 +7042,12 @@
       "IN": "N-23",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "9.1",
+      "IN": "13.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5239,6 +7064,12 @@
       "HD": "波之所杂",
       "IN": "倪之所爽",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "8.2",
+      "IN": "13.8",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -5257,6 +7088,12 @@
       "IN": "Arenn Salty feat. LDA",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "11.1",
+      "IN": "15.9",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5273,6 +7110,12 @@
       "HD": "帷畔托星",
       "IN": "灵琶弄月",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "9.0",
+      "IN": "15.5",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -5291,6 +7134,12 @@
       "IN": "StupiGGy -The Startline-",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "12.8",
+      "IN": "15.3",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5308,6 +7157,12 @@
       "IN": "iv",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "9.4",
+      "IN": "14.9",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5324,6 +7179,12 @@
       "HD": "Salt",
       "IN": "Myna feat.Sleepyhead",
       "AT": "StupiGGy"
+    },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "11.4",
+      "IN": "14.5",
+      "AT": "15.7"
     },
     "difficulties": [
       "EZ",
@@ -5343,6 +7204,12 @@
       "IN": "六回目Traveler Scend as \"Knight of Arq\"",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.5",
+      "HD": "11.9",
+      "IN": "15.9",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5359,6 +7226,12 @@
       "HD": "Barbarianerman",
       "IN": "百九十八",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "3.5",
+      "HD": "8.1",
+      "IN": "13.0",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -5377,6 +7250,12 @@
       "IN": "XMT小咩兔",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "10.0",
+      "IN": "14.8",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5394,6 +7273,12 @@
       "IN": "椒盐倪尔",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "2.5",
+      "HD": "7.5",
+      "IN": "13.0",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5410,6 +7295,12 @@
       "HD": "Catcats a.k.a. 無極 vs. H.C.C. fixed by Pcat",
       "IN": "晨",
       "AT": "Catcats a.k.a. 無極 vs. H.C.C. fixed by 野从&晨"
+    },
+    "levels": {
+      "EZ": "7.0",
+      "HD": "11.7",
+      "IN": "14.3",
+      "AT": "16.4"
     },
     "difficulties": [
       "EZ",
@@ -5429,6 +7320,12 @@
       "IN": "Self -the pAtchwork-",
       "AT": "XMT, the Abandoned Puppet"
     },
+    "levels": {
+      "EZ": "8.4",
+      "HD": "13.1",
+      "IN": "16.0",
+      "AT": "17.0"
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5447,6 +7344,12 @@
       "IN": "『兔』年大吉",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "2.0",
+      "HD": "6.5",
+      "IN": "7.0",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5463,6 +7366,12 @@
       "HD": "monochrome ILLUSION",
       "IN": "Simon_Axis",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "11.4",
+      "IN": "15.9",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -5481,6 +7390,12 @@
       "IN": "～Algax vs. RipHall～",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "10.1",
+      "IN": "15.8",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5498,6 +7413,12 @@
       "IN": "NerSAN sipping XMTea",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "1.5",
+      "HD": "4.5",
+      "IN": "13.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5514,6 +7435,12 @@
       "HD": "Su1fuRikko × rN \"judgemeNt fRom the cataStRophy\"",
       "IN": "兔咩小 VS 咩小兔 VS 小兔咩 VS 咩兔小 VS 兔小咩",
       "AT": "フィグロス譜面チーム \"Rikko feat. Ner\" -Pray for \"PHI\"-"
+    },
+    "levels": {
+      "EZ": "7.0",
+      "HD": "13.2",
+      "IN": "16.4",
+      "AT": "17.3"
     },
     "difficulties": [
       "EZ",
@@ -5533,6 +7460,12 @@
       "IN": "P & U",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "8.7",
+      "IN": "13.5",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5549,6 +7482,12 @@
       "HD": "爽夜讃歌",
       "IN": "NerSANTA & Gausbell",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "10.1",
+      "IN": "15.2",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -5567,6 +7506,12 @@
       "IN": "Barbarianerman",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "6.0",
+      "HD": "10.6",
+      "IN": "13.7",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5583,6 +7528,12 @@
       "HD": "阿爽 & 百九十八",
       "IN": "阿爽 & 百九十八",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.0",
+      "HD": "9.8",
+      "IN": "13.1",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -5601,6 +7552,12 @@
       "IN": "Ctymax vs. IUIsauce -村头烤鱼蘸凹酱-",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "10.8",
+      "IN": "15.5",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5617,6 +7574,12 @@
       "HD": "Blessing beyond myself.",
       "IN": "Salt feat. XMT小咩兔",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "10.3",
+      "IN": "15.0",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -5635,6 +7598,12 @@
       "IN": "Barbarianerman",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "8.8",
+      "IN": "14.3",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5651,6 +7620,12 @@
       "HD": "Su1fuR",
       "IN": "XMT after BarbarNerSAN",
       "AT": "小咩兔的多指课堂 vs. 上课睡大觉"
+    },
+    "levels": {
+      "EZ": "1.5",
+      "HD": "7.5",
+      "IN": "12.0",
+      "AT": "14.0"
     },
     "difficulties": [
       "EZ",
@@ -5670,6 +7645,12 @@
       "IN": "N\\erry Xmas",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "4.5",
+      "HD": "10.8",
+      "IN": "15.4",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5686,6 +7667,12 @@
       "HD": "壹號阿爽",
       "IN": "Pcat【零】198",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "7.5",
+      "HD": "12.1",
+      "IN": "16.2",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -5704,6 +7691,12 @@
       "IN": "KillJoy",
       "AT": "Unknown"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "10.5",
+      "IN": "15.5",
+      "AT": ""
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5720,6 +7713,12 @@
       "HD": "逆流而上的小咩兔",
       "IN": "Hook vs. _鉄",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "5.0",
+      "HD": "10.4",
+      "IN": "15.2",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
@@ -5738,6 +7737,12 @@
       "IN": "Arenn Saki vs. Catcats vs. 百九十八",
       "AT": "JKy"
     },
+    "levels": {
+      "EZ": "5.5",
+      "HD": "9.8",
+      "IN": "14.0",
+      "AT": "15.1"
+    },
     "difficulties": [
       "EZ",
       "HD",
@@ -5755,6 +7760,12 @@
       "HD": "Passport:Constructor",
       "IN": "Passport:Governor",
       "AT": "Unknown"
+    },
+    "levels": {
+      "EZ": "2.0",
+      "HD": "10.2",
+      "IN": "14.7",
+      "AT": ""
     },
     "difficulties": [
       "EZ",
