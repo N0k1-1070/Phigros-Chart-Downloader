@@ -9,6 +9,7 @@
   <meta name="apple-mobile-web-app-title" content="Phigros DL">
   <meta name="theme-color" content="#050811">
   <link rel="manifest" href="./manifest.json">
+  <link rel="apple-touch-icon" href="./icon.png">
   <title>Phigros Resource Downloader</title>
   <script>
     const s = document.createElement('script');
@@ -959,6 +960,10 @@
     document.getElementById('min-const').addEventListener('input', debouncedUpdate);
     document.getElementById('max-const').addEventListener('input', debouncedUpdate);
     document.getElementById('sort-select').addEventListener('change', updateView);
+ 
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js').catch(() => {});
+    }
 
     init();
   </script>
