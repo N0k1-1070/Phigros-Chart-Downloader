@@ -622,15 +622,31 @@
     }
 
     let slideTimers = [];
+    let currentFiltered = [];
+    let renderedCount = 0;
+    const RENDER_BATCH = 50;
 
     function renderSongs(songs) {
       slideTimers.forEach(id => clearInterval(id));
       slideTimers = [];
+      currentFiltered = songs;
+      renderedCount = 0;
 
       const container = document.getElementById('song-list');
       container.innerHTML = '';
+      appendMoreSongs();
+    }
 
-      songs.forEach(song => {
+    function appendMoreSongs() {
+      const container = document.getElementById('song-list');
+      if (renderedCount >= currentFiltered.length) return;
+
+      const nextBatch = currentFiltered.slice(renderedCount, renderedCount + RENDER_BATCH);
+      renderedCount += nextBatch.length;
+
+      const fragment = document.createDocumentFragment();
+
+      nextBatch.forEach(song => {
         const assetId = song.id.replace(/\.\d+$/, '');
         const baseThumb = `${REPO_RAW}/illustrationLowRes/${encodeURIComponent(assetId)}`;
 
@@ -651,7 +667,6 @@
         jacketWrap.appendChild(bgBack);
         jacketWrap.appendChild(bgFront);
 
-        // 通常サムネイルを試し、404なら難易度別(_EZ, _HD, _IN, _AT)を読み込んで2秒ごとにクロスフェード
         const mainProbe = new Image();
         mainProbe.onload = () => {
           bgFront.style.backgroundImage = `url("${baseThumb}.png")`;
@@ -661,7 +676,6 @@
           const urls = order.map(d => `${baseThumb}_${d}.png`);
           if (urls.length === 0) return;
 
-          // 先に画像をプリロードして切り替え時のチラつきを防止
           urls.forEach(u => { const img = new Image(); img.src = u; });
 
           let idx = 0;
@@ -716,9 +730,17 @@
         body.appendChild(btnGroup);
         card.appendChild(jacketWrap);
         card.appendChild(body);
-        container.appendChild(card);
+        fragment.appendChild(card);
       });
+
+      container.appendChild(fragment);
     }
+
+    window.addEventListener('scroll', () => {
+      if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 400) {
+        appendMoreSongs();
+      }
+    }, { passive: true });
 
     function yamlStr(val) {
       return `"${String(val ?? '').replace(/\\/g, '\\\\').replace(/"/g, '\\"')}"`;
@@ -807,10 +829,16 @@
       return str.replace(/[&<>"']/g, m => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[m]));
     }
 
-    document.getElementById('search-input').addEventListener('input', updateView);
+    let searchTimer = null;
+    function debouncedUpdate() {
+      clearTimeout(searchTimer);
+      searchTimer = setTimeout(updateView, 200);
+    }
+
+    document.getElementById('search-input').addEventListener('input', debouncedUpdate);
     document.getElementById('filter-at').addEventListener('change', updateView);
-    document.getElementById('min-const').addEventListener('input', updateView);
-    document.getElementById('max-const').addEventListener('input', updateView);
+    document.getElementById('min-const').addEventListener('input', debouncedUpdate);
+    document.getElementById('max-const').addEventListener('input', debouncedUpdate);
     document.getElementById('sort-select').addEventListener('change', updateView);
 
     init();
