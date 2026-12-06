@@ -128,9 +128,10 @@
         const charter = song.charters?.[diff] || 'Unknown';
         const illustrator = song.illustrator || 'Unknown';
         const lv = song.levels?.[diff];
-        const levelText = lv ? `${diff} Lv.${lv}` : diff;
+        // 小数点以下を切り捨てて整数に統一（例: "17.4" → "17"）
+        const intLv = lv && !isNaN(Number(lv)) ? Math.floor(Number(lv)) : lv;
+        const levelText = intLv ? `${diff} Lv.${intLv}` : diff;
 
-        // Phira / PhiStudio互換 info.yml（ローカルインポート用に id は省略）
         const infoYml = [
           `name: ${yamlStr(song.name)}`,
           `composer: ${yamlStr(song.composer)}`,
