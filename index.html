@@ -139,7 +139,7 @@
           `charter: ${yamlStr(charter)}`,
           `illustrator: ${yamlStr(illustrator)}`,
           `level: ${yamlStr(levelText)}`,
-          ...(numLv !== null ? [`difficulty: ${numLv}`] : []),
+          ...(numLv !== null ? `difficulty: ${numLv}` : ``),
           `chart: ${yamlStr(`${diff}.json`)}`,
           `music: ${yamlStr(`${assetId}.ogg`)}`,
           `illustration: ${yamlStr(`${assetId}.png`)}`,
