@@ -225,6 +225,54 @@
       border-color: var(--accent);
       box-shadow: 0 0 8px var(--accent-glow);
     }
+    
+    .at-check {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(10, 15, 28, 0.92);
+      border: 1px solid var(--border-color);
+      padding: 6px 10px;
+      border-radius: 6px;
+      font-size: 0.83rem;
+      color: var(--text-main);
+      cursor: pointer;
+      user-select: none;
+    }
+
+    .at-check input {
+      accent-color: var(--accent);
+      cursor: pointer;
+    }
+
+    .range-box {
+      display: inline-flex;
+      align-items: center;
+      gap: 4px;
+      background: rgba(10, 15, 28, 0.92);
+      border: 1px solid var(--border-color);
+      padding: 4px 8px;
+      border-radius: 6px;
+      font-size: 0.8rem;
+      color: var(--text-sub);
+    }
+
+    .range-box input[type="number"] {
+      width: 54px;
+      background: rgba(7, 11, 20, 0.95);
+      color: #fff;
+      border: 1px solid rgba(56, 189, 248, 0.25);
+      border-radius: 4px;
+      padding: 3px 5px;
+      font-size: 0.82rem;
+      text-align: center;
+      outline: none;
+    }
+
+    .range-box input[type="number"]:focus {
+      border-color: var(--accent);
+    }
+
 
     input[type="text"] {
       width: 100%;
@@ -433,20 +481,25 @@
       </div>
 
       <div class="filter-group">
-        <select id="filter-select">
-          <option value="all">すべて表示</option>
-          <option value="AT">AT譜面ありのみ</option>
-          <option value="16plus">最高定数 16.0以上</option>
-          <option value="15plus">最高定数 15.0以上</option>
-        </select>
+        <label class="at-check">
+          <input type="checkbox" id="filter-at">
+          <span>AT譜面あり</span>
+        </label>
+
+        <div class="range-box">
+          <span>定数</span>
+          <input type="number" id="min-const" step="0.1" min="1" max="20" placeholder="最小">
+          <span>〜</span>
+          <input type="number" id="max-const" step="0.1" min="1" max="20" placeholder="最大">
+        </div>
 
         <select id="sort-select">
-          <option value="name">曲名順 (A→Z)</option>
-          <option value="level-desc">最高定数が高い順</option>
-          <option value="level-asc">最高定数が低い順</option>
+          <option value="name-asc">曲名 (昇順)</option>
+          <option value="name-desc">曲名 (降順)</option>
+          <option value="level-asc">定数 (昇順)</option>
+          <option value="level-desc">定数 (降順)</option>
         </select>
       </div>
-    </div>
 
     <input type="text" id="search-input" placeholder="曲名・作曲者・絵師・譜師・定数で検索...">
   </div>
@@ -515,7 +568,11 @@
 
     function updateView() {
       const q = document.getElementById('search-input').value.toLowerCase();
-      const filterType = document.getElementById('filter-select').value;
+      const onlyAT = document.getElementById('filter-at').checked;
+      const minVal = parseFloat(document.getElementById('min-const').value);
+      const maxVal = parseFloat(document.getElementById('max-const').value);
+      const hasMin = !isNaN(minVal);
+      const hasMax = !isNaN(maxVal);
       const sortType = document.getElementById('sort-select').value;
 
       let filtered = allSongs.filter(s => {
@@ -529,18 +586,30 @@
           levelsStr.includes(q);
 
         if (!matchText) return false;
-        if (filterType === 'AT') return s.difficulties.includes('AT');
-        if (filterType === '16plus') return getMaxConstant(s) >= 16.0;
-        if (filterType === '15plus') return getMaxConstant(s) >= 15.0;
+        if (onlyAT && !s.difficulties.includes('AT')) return false;
+
+        if (hasMin || hasMax) {
+          const constants = Object.values(s.levels || {})
+            .map(v => parseFloat(v))
+            .filter(n => !isNaN(n));
+          const inRange = constants.some(c =>
+            (!hasMin || c >= minVal) && (!hasMax || c <= maxVal)
+          );
+          if (!inRange) return false;
+        }
+
         return true;
       });
 
       filtered.sort((a, b) => {
-        if (sortType === 'level-desc') {
-          return getMaxConstant(b) - getMaxConstant(a) || a.name.localeCompare(b.name);
+        if (sortType === 'name-desc') {
+          return b.name.localeCompare(a.name);
         }
         if (sortType === 'level-asc') {
           return getMaxConstant(a) - getMaxConstant(b) || a.name.localeCompare(b.name);
+        }
+        if (sortType === 'level-desc') {
+          return getMaxConstant(b) - getMaxConstant(a) || a.name.localeCompare(b.name);
         }
         return a.name.localeCompare(b.name);
       });
@@ -681,7 +750,9 @@
     }
 
     document.getElementById('search-input').addEventListener('input', updateView);
-    document.getElementById('filter-select').addEventListener('change', updateView);
+    document.getElementById('filter-at').addEventListener('change', updateView);
+    document.getElementById('min-const').addEventListener('input', updateView);
+    document.getElementById('max-const').addEventListener('input', updateView);
     document.getElementById('sort-select').addEventListener('change', updateView);
 
     init();
