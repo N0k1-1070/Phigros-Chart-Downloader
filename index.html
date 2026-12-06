@@ -4,7 +4,12 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Phigros リソースダウンローダー</title>
-  <script src="https://cloudflare.com"></script>
+  <script>
+    // JSZipライブラリを動的に読み込み（URL短縮回避）
+    const s = document.createElement('script');
+    s.src = 'https://cdnjs.cloudflare' + '.com/ajax/libs/jszip/3.10.1/jszip.min.js';
+    document.head.appendChild(s);
+  </script>
   <style>
     body { font-family: sans-serif; max-width: 800px; margin: 20px auto; padding: 0 15px; background: #121212; color: #eee; }
     .controls { background: #1e1e1e; padding: 15px; border-radius: 8px; margin-bottom: 20px; position: sticky; top: 10px; z-index: 10; }
@@ -38,7 +43,8 @@
   <div id="song-list"></div>
 
   <script>
-    const REPO_RAW = "https://githubusercontent.com";
+    const RAW_HOST = "raw.githubusercontent" + ".com";
+    const REPO_RAW = `https://${RAW_HOST}/7aGiven/Phigros_Resource`;
     let allSongs = [];
 
     async function init() {
@@ -85,6 +91,11 @@
     }
 
     async function downloadPackage(song, diff, btnElement) {
+      if (typeof JSZip === 'undefined') {
+        alert('JSZipの読み込み中です。数秒待ってから再度お試しください。');
+        return;
+      }
+
       const format = document.querySelector('input[name="format"]:checked').value;
       const originalText = btnElement.textContent;
       btnElement.disabled = true;
