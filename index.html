@@ -130,9 +130,8 @@
         const lv = song.levels?.[diff];
         const levelText = lv ? `${diff} Lv.${lv}` : diff;
 
-        // Phira / PhiStudio互換 info.yml（id, aspectRatio, backgroundDim 追加済み）
+        // Phira / PhiStudio互換 info.yml（ローカルインポート用に id は省略）
         const infoYml = [
-          `id: ${yamlStr(`${song.id}_${diff}`)}`,
           `name: ${yamlStr(song.name)}`,
           `composer: ${yamlStr(song.composer)}`,
           `charter: ${yamlStr(charter)}`,
@@ -145,7 +144,7 @@
           `backgroundDim: 0.6`
         ].join("\n");
 
-        zip.file("info.yml", infoTxt = infoYml);
+        zip.file("info.yml", infoYml);
         zip.file(`${assetId}.ogg`, await musicRes.blob());
         zip.file(`${diff}.json`, await chartRes.blob());
         zip.file(`${assetId}.png`, await imageRes.blob());
