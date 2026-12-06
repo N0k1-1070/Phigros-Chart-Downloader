@@ -178,18 +178,26 @@
       overflow: hidden;
       background: #0d1117;
       border: 1px solid rgba(255, 255, 255, 0.08);
+      position: relative;
+      user-select: none;
+      -webkit-user-select: none;
+      -webkit-touch-callout: none;
     }
 
-    .jacket-wrap img {
+    .jacket-bg {
       width: 100%;
       height: 100%;
-      object-fit: cover;
-      display: block;
-      transition: transform 0.3s ease;
+      background-size: cover;
+      background-position: center;
+      filter: blur(2.5px) brightness(0.92);
+      transform: scale(1.12);
+      transition: transform 0.3s ease, filter 0.3s ease;
+      pointer-events: none;
     }
 
-    .song-card:hover .jacket-wrap img {
-      transform: scale(1.05);
+    .song-card:hover .jacket-bg {
+      filter: blur(1.5px) brightness(1);
+      transform: scale(1.16);
     }
 
     .song-body {
@@ -449,12 +457,10 @@
 
         const jacketWrap = document.createElement('div');
         jacketWrap.className = 'jacket-wrap';
-        const img = document.createElement('img');
-        img.src = thumbUrl;
-        img.alt = song.name;
-        img.loading = 'lazy';
-        img.onerror = () => { img.style.display = 'none'; };
-        jacketWrap.appendChild(img);
+        const bgDiv = document.createElement('div');
+        bgDiv.className = 'jacket-bg';
+        bgDiv.style.backgroundImage = `url("${thumbUrl}")`;
+        jacketWrap.appendChild(bgDiv);
 
         const body = document.createElement('div');
         body.className = 'song-body';
