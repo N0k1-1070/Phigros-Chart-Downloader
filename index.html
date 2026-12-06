@@ -39,8 +39,6 @@
       background-color: var(--bg-main);
       color: var(--text-main);
       min-height: 100vh;
-      position: relative;
-      overflow-x: hidden;
     }
 
     /* 近未来背景：発光オーラ＆デジタルグリッド */
@@ -72,8 +70,8 @@
       -webkit-mask-image: radial-gradient(ellipse at 50% 35%, rgba(0, 0, 0, 0.95) 25%, rgba(0, 0, 0, 0.25) 100%);
       pointer-events: none;
     }
-    
-    /* 下から上へ波のように発光するパルスエフェクト */    /* 下から上へ波のように発光するパルスエフェクト（GPU軽量版） */
+
+    /* 下から上へ波のように発光するパルスエフェクト（GPU軽量版） */
     .cyber-wave {
       position: fixed;
       inset: 0;
@@ -151,7 +149,6 @@
       margin-top: 6px;
       opacity: 0.85;
     }
-
     .controls {
       background: var(--bg-panel);
       backdrop-filter: blur(14px);
@@ -225,7 +222,7 @@
       border-color: var(--accent);
       box-shadow: 0 0 8px var(--accent-glow);
     }
-    
+
     .at-check {
       display: inline-flex;
       align-items: center;
@@ -273,10 +270,14 @@
       border-color: var(--accent);
     }
 
+    .search-wrap {
+      position: relative;
+      width: 100%;
+    }
 
     input[type="text"] {
       width: 100%;
-      padding: 10px 14px;
+      padding: 10px 36px 10px 14px;
       border-radius: 6px;
       border: 1px solid var(--border-color);
       background: rgba(7, 11, 20, 0.9);
@@ -289,15 +290,6 @@
     input[type="text"]:focus {
       border-color: var(--accent);
       box-shadow: 0 0 12px var(--accent-glow);
-    }
-
-    .search-wrap {
-      position: relative;
-      width: 100%;
-    }
-
-    .search-wrap input[type="text"] {
-      padding-right: 36px;
     }
 
     .clear-btn {
@@ -467,8 +459,8 @@
       position: fixed;
       right: 16px;
       bottom: 16px;
-      z-index: 50;
-      background: rgba(10, 16, 30, 0.9);
+      z-index: 999;
+      background: rgba(10, 16, 30, 0.92);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
       border: 1px solid rgba(56, 189, 248, 0.45);
@@ -547,6 +539,7 @@
 </head>
 <body>
   <div class="cyber-wave"></div>
+
   <header>
     <h1>Phigros Resource Downloader</h1>
     <div class="subtitle">音楽・譜面・ジャケットを一括パッケージ化（ZIP / PEZ）</div>
@@ -580,7 +573,7 @@
         </select>
       </div>
     </div>
-    
+
     <div class="search-wrap">
       <input type="text" id="search-input" placeholder="曲名・作曲者・絵師・譜師・定数で検索...">
       <button type="button" id="search-clear" class="clear-btn" title="検索をクリア">✕</button>
@@ -591,6 +584,7 @@
   <div id="song-list"></div>
 
   <button id="scroll-top" class="scroll-top-btn" type="button" title="一番上へ戻る">▲</button>
+
   <div class="bgm-player">
     <button id="bgm-toggle" class="bgm-btn" type="button">▶ BGM OFF</button>
     <input id="bgm-volume" class="bgm-vol" type="range" min="0" max="1" step="0.05" value="0.4" title="BGM音量">
@@ -600,7 +594,7 @@
   <script>
     const RAW_HOST = "raw.githubusercontent" + ".com";
     const REPO_RAW = `https://${RAW_HOST}/7aGiven/Phigros_Resource`;
-    let allSongs = new Array();
+    let allSongs = [];
 
     const bgmAudio = document.getElementById('bgm-audio');
     const bgmToggle = document.getElementById('bgm-toggle');
@@ -632,6 +626,7 @@
       document.removeEventListener('pointerdown', autoStartBgmOnce);
     }
     document.addEventListener('pointerdown', autoStartBgmOnce);
+
     async function init() {
       try {
         const res = await fetch('./songs.json?t=' + Date.now());
@@ -717,7 +712,6 @@
       container.innerHTML = '';
       appendMoreSongs();
     }
-
     function appendMoreSongs() {
       const container = document.getElementById('song-list');
       if (renderedCount >= currentFiltered.length) return;
@@ -817,11 +811,18 @@
       container.appendChild(fragment);
     }
 
+    const scrollTopBtn = document.getElementById('scroll-top');
+
     window.addEventListener('scroll', () => {
       if (window.innerHeight + window.scrollY >= document.body.offsetHeight - 400) {
         appendMoreSongs();
       }
+      scrollTopBtn.classList.toggle('visible', window.scrollY > 300);
     }, { passive: true });
+
+    scrollTopBtn.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
 
     function yamlStr(val) {
       return `"${String(val ?? '').replace(/\\/g, '\\\\').replace(/"/g, '\\"')}"`;
@@ -853,7 +854,6 @@
           fetch(defaultImageUrl)
         ]);
 
-        // 通常ジャケットが存在しない場合は難易度別ジャケット(_EZ.png / _AT.png等)を取得
         if (!imageRes.ok) {
           imageRes = await fetch(diffImageUrl);
         }
@@ -877,7 +877,7 @@
           `charter: ${yamlStr(charter)}`,
           `illustrator: ${yamlStr(illustrator)}`,
           `level: ${yamlStr(levelText)}`,
-          ...(hasValidLv ? [`difficulty: ${parsedLv}`] : new Array()),
+          ...(hasValidLv ? [`difficulty: ${parsedLv}`] : []),
           `chart: ${yamlStr(`${diff}.json`)}`,
           `music: ${yamlStr(`${assetId}.ogg`)}`,
           `illustration: ${yamlStr(`${assetId}.png`)}`,
@@ -916,12 +916,12 @@
       searchTimer = setTimeout(updateView, 200);
     }
 
-    document.getElementById('search-input').addEventListener('input', debouncedUpdate);
     const searchInput = document.getElementById('search-input');
     const searchClear = document.getElementById('search-clear');
 
     searchInput.addEventListener('input', () => {
       searchClear.classList.toggle('visible', searchInput.value.length > 0);
+      debouncedUpdate();
     });
 
     searchClear.addEventListener('click', () => {
@@ -936,16 +936,6 @@
     document.getElementById('min-const').addEventListener('input', debouncedUpdate);
     document.getElementById('max-const').addEventListener('input', debouncedUpdate);
     document.getElementById('sort-select').addEventListener('change', updateView);
-
-    const scrollTopBtn = document.getElementById('scroll-top');
-
-    window.addEventListener('scroll', () => {
-      scrollTopBtn.classList.toggle('visible', window.scrollY > 300);
-    }, { passive: true });
-
-    scrollTopBtn.addEventListener('click', () => {
-      window.scrollTo({ top: 0, behavior: 'smooth' });
-    });
 
     init();
   </script>
