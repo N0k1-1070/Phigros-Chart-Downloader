@@ -19,12 +19,9 @@ async function main() {
   const infoMap = new Map();
   if (infoRes.ok) {
     const tsvText = await infoRes.text();
-    const lines = tsvText.split(/\r?\n/);
-    for (const line of lines) {
+    for (const line of tsvText.split(/\r?\n/)) {
       if (!line.trim()) continue;
       const cols = line.split('\t');
-      // 1列目: ベースID (例: Glaciaxion.SunsetRay)
-      // 2列目: 正式曲名, 3列目: 作曲者, 4列目: 絵師, 5〜8列目: EZ/HD/IN/ATの譜師
       const baseId = cols[0]?.trim();
       if (baseId) {
         infoMap.set(baseId, {
@@ -42,10 +39,41 @@ async function main() {
     }
     console.log(`info.tsv 読み込み完了: ${infoMap.size} 件`);
   } else {
-    console.warn('info.tsv の取得に失敗したためフォルダ名から抽出します:', infoRes.status);
+    console.warn('info.tsv の取得に失敗:', infoRes.status);
   }
 
-  // 2. chartブランチから全フォルダ・難易度一覧を取得
+  // 2. infoブランチから difficulty.tsv（スペル揺れ diffculty.tsv にも対応）を取得
+  let diffRes = await fetch(`https://${rawHost}/${OWNER}/${REPO}/${INFO_BRANCH}/difficulty.tsv`, {
+    headers: { 'User-Agent': 'Phigros-Resource-Downloader' }
+  });
+  if (!diffRes.ok) {
+    diffRes = await fetch(`https://${rawHost}/${OWNER}/${REPO}/${INFO_BRANCH}/diffculty.tsv`, {
+      headers: { 'User-Agent': 'Phigros-Resource-Downloader' }
+    });
+  }
+
+  const diffMap = new Map();
+  if (diffRes.ok) {
+    const diffText = await diffRes.text();
+    for (const line of diffText.split(/\r?\n/)) {
+      if (!line.trim()) continue;
+      const cols = line.split('\t');
+      const baseId = cols[0]?.trim();
+      if (baseId) {
+        diffMap.set(baseId, {
+          EZ: cols[1]?.trim() || '',
+          HD: cols[2]?.trim() || '',
+          IN: cols[3]?.trim() || '',
+          AT: cols[4]?.trim() || ''
+        });
+      }
+    }
+    console.log(`difficulty.tsv 読み込み完了: ${diffMap.size} 件`);
+  } else {
+    console.warn('difficulty.tsv の取得に失敗:', diffRes.status);
+  }
+
+  // 3. chartブランチから全フォルダ・難易度一覧を取得
   const treeUrl = `https://${apiHost}/repos/${OWNER}/${REPO}/git/trees/${CHART_BRANCH}?recursive=1`;
   const treeRes = await fetch(treeUrl, {
     headers: { 'User-Agent': 'Phigros-Resource-Downloader' }
@@ -65,9 +93,9 @@ async function main() {
       const [, songId, diff] = match;
 
       if (!songMap.has(songId)) {
-        // 末尾の ".0" 等を取り除いて info.tsv のキーと照合
         const baseId = songId.replace(/\.\d+$/, '');
         const meta = infoMap.get(baseId);
+        const levels = diffMap.get(baseId) || {};
 
         const parts = songId.split('.');
         const fallbackName = parts[0] || songId;
@@ -79,6 +107,7 @@ async function main() {
           composer: meta?.composer || fallbackComposer,
           illustrator: meta?.illustrator || 'Unknown',
           charters: meta?.charters || {},
+          levels: levels,
           difficulties: []
         });
       }
