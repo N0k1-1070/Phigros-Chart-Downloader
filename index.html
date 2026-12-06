@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Phigros リソースダウンローダー</title>
   <script>
-    // JSZipライブラリを動的に読み込み（URL短縮回避）
     const s = document.createElement('script');
     s.src = 'https://cdnjs.cloudflare' + '.com/ajax/libs/jszip/3.10.1/jszip.min.js';
     document.head.appendChild(s);
@@ -17,7 +16,7 @@
     .song-card { background: #1e1e1e; padding: 12px 15px; margin-bottom: 10px; border-radius: 6px; display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 10px; }
     .song-info { flex: 1; min-width: 200px; }
     .song-title { font-weight: bold; font-size: 1.05em; }
-    .song-composer { font-size: 0.85em; color: #aaa; }
+    .song-composer { font-size: 0.85em; color: #aaa; margin-top: 2px; }
     .diff-buttons { display: flex; gap: 6px; }
     button { padding: 6px 12px; border: none; border-radius: 4px; cursor: pointer; font-weight: bold; color: #fff; }
     button:disabled { opacity: 0.5; cursor: wait; }
@@ -36,7 +35,7 @@
       <label><input type="radio" name="format" value="zip" checked> .zip（デフォルト）</label>
       <label style="margin-left: 12px;"><input type="radio" name="format" value="pez"> .pez（Phira用）</label>
     </div>
-    <input type="text" id="search-input" placeholder="曲名・作曲者で検索...">
+    <input type="text" id="search-input" placeholder="曲名・作曲者・譜師で検索...">
   </div>
 
   <div id="status">楽曲リストを読み込み中...</div>
@@ -80,6 +79,7 @@
           const btn = document.createElement('button');
           btn.className = `btn-${diff}`;
           btn.textContent = diff;
+          btn.title = song.charters?.[diff] ? `Charter: ${song.charters[diff]}` : diff;
           btn.onclick = () => downloadPackage(song, diff, btn);
           btnGroup.appendChild(btn);
         });
@@ -118,7 +118,9 @@
         }
 
         const zip = new JSZip();
+        const charter = song.charters?.[diff] || 'Unknown';
 
+        // Phira / PhiStudio互換 info.txt
         const infoTxt = [
           "#",
           `Name: ${song.name}`,
@@ -128,7 +130,8 @@
           `Chart: ${diff}.json`,
           `Level: ${diff}`,
           `Composer: ${song.composer}`,
-          `Charter: Unknown`
+          `Charter: ${charter}`,
+          `Illustrator: ${song.illustrator || 'Unknown'}`
         ].join("\n");
 
         zip.file("info.txt", infoTxt);
@@ -136,10 +139,13 @@
         zip.file(`${diff}.json`, await chartRes.blob());
         zip.file(`${song.id}.png`, await imageRes.blob());
 
+        // ファイル名に使えない記号を安全な文字に置換
+        const safeFileName = song.name.replace(/[\\/:*?"<>|]/g, '_');
+
         const blob = await zip.generateAsync({ type: "blob" });
         const a = document.createElement("a");
         a.href = URL.createObjectURL(blob);
-        a.download = `${song.name}_${diff}.${format}`;
+        a.download = `${safeFileName}_${diff}.${format}`;
         a.click();
         URL.revokeObjectURL(a.href);
       } catch (err) {
@@ -156,9 +162,12 @@
 
     document.getElementById('search-input').addEventListener('input', (e) => {
       const q = e.target.value.toLowerCase();
-      const filtered = allSongs.filter(s =>
-        s.name.toLowerCase().includes(q) || s.composer.toLowerCase().includes(q)
-      );
+      const filtered = allSongs.filter(s => {
+        const chartersStr = Object.values(s.charters || {}).join(' ').toLowerCase();
+        return s.name.toLowerCase().includes(q) ||
+               s.composer.toLowerCase().includes(q) ||
+               chartersStr.includes(q);
+      });
       renderSongs(filtered);
     });
 
