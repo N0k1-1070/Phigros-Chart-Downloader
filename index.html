@@ -607,24 +607,43 @@
 
     let audioCtx = null;
     let gainNode = null;
-    let bgmRawPromise = fetch('./bgm.mp3')
-      .then(r => (r.ok ? r.arrayBuffer() : fetch('./bgm.ogg').then(r2 => (r2.ok ? r2.arrayBuffer() : null))))
-      .catch(() => null);
+    let bgmRawBuffer = null;
+    let bgmFetchPromise = null;
     let bgmBuffer = null;
     let bgmSource = null;
     let isBgmPlaying = false;
     let bgmManualOff = false;
-    let isStarting = false;
 
     function updateBgmLabel() {
       bgmToggle.textContent = isBgmPlaying ? '❚❚ BGM ON' : '▶ BGM OFF';
     }
 
+    function loadBgmArrayBuffer() {
+      if (bgmRawBuffer) return Promise.resolve(bgmRawBuffer);
+      if (!bgmFetchPromise) {
+        bgmFetchPromise = fetch('./bgm.mp3')
+          .then(r => (r.ok ? r.arrayBuffer() : fetch('./bgm.ogg').then(r2 => (r2.ok ? r2.arrayBuffer() : null))))
+          .then(buf => {
+            bgmRawBuffer = buf;
+            bgmFetchPromise = null;
+            return buf;
+          })
+          .catch(() => {
+            bgmFetchPromise = null;
+            return null;
+          });
+      }
+      return bgmFetchPromise;
+    }
+
+    // バックグラウンドで先に音声データを取得開始
+    loadBgmArrayBuffer();
+
     async function startWebAudioBgm() {
-      if (bgmManualOff || isBgmPlaying || isStarting) return;
-      isStarting = true;
+      if (bgmManualOff || isBgmPlaying) return;
 
       try {
+        // ユーザー操作の同期コンテキスト内で即座に生成・resumeする
         if (!audioCtx) {
           const AudioCtx = window.AudioContext || window.webkitAudioContext;
           audioCtx = new AudioCtx();
@@ -633,25 +652,23 @@
           gainNode.connect(audioCtx.destination);
         }
 
-        if (audioCtx.state === 'suspended') {
-          await audioCtx.resume();
-        }
+        const resumePromise = audioCtx.state === 'suspended' ? audioCtx.resume() : Promise.resolve();
+        await resumePromise;
 
-        // ロック解除に失敗した場合はコンテキストを破棄して次のタップに備える
         if (audioCtx.state !== 'running') {
           try { await audioCtx.close(); } catch (e) {}
           audioCtx = null;
           gainNode = null;
-          isStarting = false;
           return;
         }
 
         if (!bgmBuffer) {
-          const raw = await bgmRawPromise;
-          if (!raw) throw new Error('BGM file not found or unreadable');
+          const raw = await loadBgmArrayBuffer();
+          if (!raw) return;
           bgmBuffer = await audioCtx.decodeAudioData(raw.slice(0));
         }
 
+        // await 中に別イベントですでに再生開始・または手動OFFされていたら二重再生を防ぐ
         if (bgmManualOff || isBgmPlaying) return;
 
         bgmSource = audioCtx.createBufferSource();
@@ -665,8 +682,6 @@
         removeAutoStartListeners();
       } catch (e) {
         updateBgmLabel();
-      } finally {
-        isStarting = false;
       }
     }
 
@@ -680,7 +695,7 @@
       updateBgmLabel();
     }
 
-    const autoStartEvents = ['click', 'touchend', 'keydown'];
+    const autoStartEvents = ['click', 'pointerup', 'keydown'];
 
     function removeAutoStartListeners() {
       autoStartEvents.forEach(ev => {
