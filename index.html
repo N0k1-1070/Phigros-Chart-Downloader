@@ -608,7 +608,7 @@
     let audioCtx = null;
     let gainNode = null;
     let bgmRawPromise = fetch('./bgm.mp3')
-      .then(r => (r.ok ? r.arrayBuffer() : fetch('./bgm.ogg').then(r2 => r2.arrayBuffer())))
+      .then(r => (r.ok ? r.arrayBuffer() : fetch('./bgm.ogg').then(r2 => (r2.ok ? r2.arrayBuffer() : null))))
       .catch(() => null);
     let bgmBuffer = null;
     let bgmSource = null;
@@ -637,9 +637,18 @@
           await audioCtx.resume();
         }
 
+        // ロック解除に失敗した場合はコンテキストを破棄して次のタップに備える
+        if (audioCtx.state !== 'running') {
+          try { await audioCtx.close(); } catch (e) {}
+          audioCtx = null;
+          gainNode = null;
+          isStarting = false;
+          return;
+        }
+
         if (!bgmBuffer) {
           const raw = await bgmRawPromise;
-          if (!raw) throw new Error('BGM load failed');
+          if (!raw) throw new Error('BGM file not found or unreadable');
           bgmBuffer = await audioCtx.decodeAudioData(raw.slice(0));
         }
 
@@ -671,15 +680,7 @@
       updateBgmLabel();
     }
 
-    const autoStartEvents = [
-      'touchstart',
-      'touchend',
-      'pointerdown',
-      'mousedown',
-      'keydown',
-      'wheel',
-      'scroll'
-    ];
+    const autoStartEvents = ['click', 'touchend', 'keydown'];
 
     function removeAutoStartListeners() {
       autoStartEvents.forEach(ev => {
