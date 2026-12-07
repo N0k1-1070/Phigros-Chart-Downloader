@@ -609,6 +609,12 @@
     const bgmToggle = document.getElementById('bgm-toggle');
     const bgmVolume = document.getElementById('bgm-volume');
 
+    // 保存された音量を復元（未保存なら初期値 0.4）
+    const savedVol = localStorage.getItem('phigros_dl_bgm_vol');
+    if (savedVol !== null && !isNaN(parseFloat(savedVol))) {
+      bgmVolume.value = savedVol;
+    }
+
     let audioCtx = null;
     let gainNode = null;
     let bgmRawBuffer = null;
@@ -617,6 +623,7 @@
     let bgmSource = null;
     let isBgmPlaying = false;
     let bgmManualOff = false;
+    let wasPlayingBeforeHide = false;
 
     function updateBgmLabel() {
       bgmToggle.textContent = isBgmPlaying ? '❚❚ BGM ON' : '▶ BGM OFF';
@@ -640,14 +647,12 @@
       return bgmFetchPromise;
     }
 
-    // バックグラウンドで先に音声データを取得開始
     loadBgmArrayBuffer();
 
     async function startWebAudioBgm() {
-      if (bgmManualOff || isBgmPlaying) return;
+      if (bgmManualOff || isBgmPlaying || document.hidden) return;
 
       try {
-        // ユーザー操作の同期コンテキスト内で即座に生成・resumeする
         if (!audioCtx) {
           const AudioCtx = window.AudioContext || window.webkitAudioContext;
           audioCtx = new AudioCtx();
@@ -672,8 +677,7 @@
           bgmBuffer = await audioCtx.decodeAudioData(raw.slice(0));
         }
 
-        // await 中に別イベントですでに再生開始・または手動OFFされていたら二重再生を防ぐ
-        if (bgmManualOff || isBgmPlaying) return;
+        if (bgmManualOff || isBgmPlaying || document.hidden) return;
 
         bgmSource = audioCtx.createBufferSource();
         bgmSource.buffer = bgmBuffer;
@@ -715,20 +719,45 @@
         startWebAudioBgm();
       } else {
         bgmManualOff = true;
+        wasPlayingBeforeHide = false;
         stopWebAudioBgm();
       }
     });
 
     bgmVolume.addEventListener('input', (e) => {
+      const val = parseFloat(e.target.value);
       if (gainNode) {
-        gainNode.gain.value = parseFloat(e.target.value);
+        gainNode.gain.value = val;
+      }
+      localStorage.setItem('phigros_dl_bgm_vol', String(val));
+    });
+
+    // バックグラウンド移行時に自動停止・復帰時に自動再開
+    document.addEventListener('visibilitychange', () => {
+      if (document.hidden) {
+        if (isBgmPlaying) {
+          wasPlayingBeforeHide = true;
+          stopWebAudioBgm();
+        }
+      } else {
+        if (wasPlayingBeforeHide && !bgmManualOff) {
+          wasPlayingBeforeHide = false;
+          startWebAudioBgm();
+        }
+      }
+    });
+
+    window.addEventListener('pagehide', () => {
+      if (isBgmPlaying) {
+        wasPlayingBeforeHide = true;
+        stopWebAudioBgm();
       }
     });
 
     autoStartEvents.forEach(ev => {
       document.addEventListener(ev, startWebAudioBgm, { passive: true });
     });
-
+    
     async function init() {
       try {
         const res = await fetch('./songs.json?t=' + Date.now());
