@@ -671,10 +671,20 @@
       updateBgmLabel();
     }
 
+    const autoStartEvents = [
+      'touchstart',
+      'touchend',
+      'pointerdown',
+      'mousedown',
+      'keydown',
+      'wheel',
+      'scroll'
+    ];
+
     function removeAutoStartListeners() {
-      document.removeEventListener('pointerup', startWebAudioBgm);
-      document.removeEventListener('touchend', startWebAudioBgm);
-      document.removeEventListener('keydown', startWebAudioBgm);
+      autoStartEvents.forEach(ev => {
+        document.removeEventListener(ev, startWebAudioBgm);
+      });
     }
 
     bgmToggle.addEventListener('click', (e) => {
@@ -695,9 +705,9 @@
       }
     });
 
-    document.addEventListener('pointerup', startWebAudioBgm);
-    document.addEventListener('touchend', startWebAudioBgm);
-    document.addEventListener('keydown', startWebAudioBgm);
+    autoStartEvents.forEach(ev => {
+      document.addEventListener(ev, startWebAudioBgm, { passive: true });
+    });
 
     async function init() {
       try {
